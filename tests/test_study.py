@@ -43,7 +43,12 @@ def committed() -> Any:
     return json.loads((study.DOCS / "results.json").read_text(encoding="utf-8"))
 
 
-# Processors may differ in the last digits, so equality is not asked for.
+# Processors round the last bit differently, and one bit can turn one simulated coin.
+# One changed match of 9,000 moves an accuracy by 0.0001, so this leaves room for a few of them.
+TOLERANCE = 5e-4
+
+
+# Counts and names must be exact; only measured numbers get the tolerance.
 def close(found: Any, expected: Any) -> bool:
     """Say whether two nested results are equal up to a very small difference."""
     # Dictionaries need the same names in both.
@@ -54,8 +59,12 @@ def close(found: Any, expected: Any) -> bool:
     if isinstance(expected, list):
         # And close items.
         return len(found) == len(expected) and all(close(a, b) for a, b in zip(found, expected, strict=True))
-    # Numbers may differ by two units of the last printed digit.
-    return bool(found == expected if isinstance(expected, str) else abs(found - expected) <= 2e-4)
+    # Measured numbers are the only values with a fraction.
+    if isinstance(expected, float):
+        # The same tolerance for every score.
+        return bool(abs(found - expected) <= TOLERANCE)
+    # Whole numbers and texts do not depend on the processor.
+    return bool(found == expected)
 
 
 # The promise "every number comes from a run that anyone can repeat".
@@ -159,10 +168,12 @@ def test_the_study_runs_outside_the_repository(
 
 # A guard for the helper above, because a helper that always agrees proves nothing.
 def test_the_comparison_helper_sees_a_difference() -> None:
-    """A difference in the third digit is reported."""
+    """A difference in the third digit or in a count is reported."""
     # Nested, as in the results.
     assert not close({"a": [0.501]}, {"a": [0.5]})
-    # And a missing name too.
+    # A count has no tolerance.
+    assert not close({"n": 9001}, {"n": 9000})
+    # And a missing name is found too.
     assert not close({}, {"a": 1.0})
     # Equal values pass.
     assert close({"a": [np.float64(0.5)]}, {"a": [0.5]})

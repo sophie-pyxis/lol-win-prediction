@@ -51,8 +51,8 @@ def test_no_forecast_uses_a_result_of_its_own_patch_or_later() -> None:
     ]
     # One model at a time.
     for forecast in forecasts:
-        # Equal to the last bit.
-        assert np.array_equal(forecast(matches)[known], forecast(changed)[known])
+        # A leak would move chances by far more than this rounding room.
+        assert np.allclose(forecast(matches)[known], forecast(changed)[known], rtol=0, atol=1e-10)
 
 
 # The first version said that swapping the teams swaps the answer; a side advantage forbids that.
@@ -169,4 +169,4 @@ def test_the_history_keeps_each_moment() -> None:
     # Only the first four patches.
     short: list[Belief] = walk(matches.select(matches.patch < 4), SETTINGS)[1]
     # The fourth moment is the same in both.
-    assert np.array_equal(full[3].covariance, short[3].covariance)
+    assert np.allclose(full[3].covariance, short[3].covariance, rtol=0, atol=1e-10)
