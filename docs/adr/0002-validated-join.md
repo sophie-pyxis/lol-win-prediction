@@ -1,6 +1,6 @@
 # 0002: Joins declare what they expect
 
-**Status:** accepted | **Architect:** Sophie Pyxis
+**Status:** superseded by [0004](0004-typed-keys-and-counted-refusals.md) | **Architect:** Sophie Pyxis
 
 ## Context
 
@@ -8,12 +8,8 @@
 
 ## Decision
 
-Use `validate='one_to_one'` and test a known player.
+Use `validate='one_to_one'` in pandas and test a known player.
 
-## Options refused
+## Why it was replaced
 
-- Check by eye: that is how the error got in.
-
-## Consequences
-
-- A bad key now stops the run.
+The check protected the join and nothing else. Matches where both sides won, where one champion sat on both sides, or where a seat appeared twice still passed. Dropped matches were not counted.

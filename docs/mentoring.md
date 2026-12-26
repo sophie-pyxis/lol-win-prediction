@@ -1,17 +1,36 @@
-# Mentoring guide: Win prediction from League of Legends line-ups
+# Mentoring guide
 
-Read the README first, answer alone, then compare with the decision records.
+Read the README first. Answer alone, then compare with the notes.
 
-1. The wrong join gave a plausible score. How would you have found it?
-2. Accuracy is 70%. Is it good? Compared with what?
-3. The game changes every two weeks. What happens to the model?
-4. How would you add bans without a table of a thousand columns?
-5. When would you stop working on this model?
+## Senior engineer
 
-## What a good answer has
+1. **Two results tables use whole numbers as keys. How do you stop a wrong join?**
+   A good answer names different types for the keys, a check that every key is known, and a count of refused rows. It says that a join without an error proves nothing.
+2. **Accuracy is 70%. Is it good?**
+   A good answer asks "compared with what?" twice: with a simple rule, and with the best possible value. It finds the ceiling in `ceilings()`.
+3. **One champion won four of four games. What is its strength?**
+   A good answer explains why the estimate would be infinite without a starting belief, and why the interval matters more than the number.
+4. **Why does a draft and its mirror not add up to 100%?**
+   A good answer names the side advantage, and says that a test with a wide tolerance can hide it.
 
-| Level | Expect |
-|---|---|
-| Senior engineer | A correct solution, its tests and its failure modes |
-| Principal engineer | The option refused, what breaks at ten times the volume, and the cost |
-| Principal architect | Who owns the decision, when to revisit it, and what it forces on other teams |
+## Principal engineer
+
+1. **The pair model wins with a significant difference. Why not adopt it?**
+   A good answer compares the gain with what is possible (about a tenth), with the cost of 870 numbers, and with the loss at small volumes. It also says what the refusal costs: intervals that are too short.
+2. **The intervals hold the truth in 86% of the cases for popular champions, not in 95%. Find the cause.**
+   A good answer changes one thing at a time: without pair effects the share is 97%. More data does not help, because the error is in the model and not in the sample.
+3. **How would you evaluate with real matches?**
+   A good answer keeps the time order, resamples players or days, and says that the same players return.
+4. **What breaks with 170 champions and 100 million matches?**
+   A good answer finds the square growth of the pairs and the memory of the draft table. It feeds a patch in blocks, since the evidence of blocks can be added.
+
+## Principal architect
+
+1. **A product team wants to show "win chance" during the draft. What do you ask first?**
+   A good answer asks which decision the number supports, who is harmed by false certainty, and what the policy of the data owner allows.
+2. **Who owns the assumptions of a simulation?**
+   A good answer names an owner, a written record, and the rule that every score stands beside its ceiling.
+3. **When do you stop this project?**
+   A good answer uses the ceiling: most of the result is not in the draft. More modelling cannot change that, only other data can.
+4. **What must be true before real data comes in?**
+   A good answer covers rights and policy, personal data of players, reconciliation with the source, and an evaluation that respects time and players.

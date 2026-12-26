@@ -1,6 +1,6 @@
 # 0003: Blue is +1 and red is -1
 
-**Status:** accepted | **Architect:** Sophie Pyxis
+**Status:** superseded by [0005](0005-dynamic-bradley-terry.md) | **Architect:** Sophie Pyxis
 
 ## Context
 
@@ -8,17 +8,8 @@ A model that sees two separate sides can give chances that do not add up to one.
 
 ## Decision
 
-Use signed picks with logistic regression, which is the Bradley-Terry model of paired comparisons applied to teams.
+Use signed picks with logistic regression.
 
-## Options refused
+## Why it was replaced
 
-- Gradient boosting: may find pairs of champions that work together, once there is enough data.
-
-## Consequences
-
-- Each weight is the strength of a champion.
-- Team synergy is not captured.
-
-## Sources
-
-- Bradley, R. A. and Terry, M. E. (1952). Rank analysis of incomplete block designs: the method of paired comparisons. *Biometrika*, 39(3/4). [Link](https://doi.org/10.1093/biomet/39.3-4.324)
+The signed picks stay. The promise "swapping the teams swaps the answer" was wrong. The model had a hidden constant, which is the advantage of the blue side. With a clear advantage, a draft and its mirror added up to 1.19 in the review. The penalty was a library default that nobody had chosen, and no strength had an interval.
