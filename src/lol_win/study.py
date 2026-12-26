@@ -521,12 +521,14 @@ def main() -> None:
     print("Simulating seasons and testing six forecasts in time order...", flush=True)
     # All the work.
     results, exported = run()
-    # The numbers behind every sentence of the documents.
-    (DOCS / "results.json").write_text(json.dumps(results, indent=1) + "\n", encoding="utf-8", newline="\n")
-    # Compact, because no person reads the weights.
-    compact = json.dumps(exported, separators=(",", ":")) + "\n"
-    # The page and the test of the page read this file.
-    (DOCS / "weights.json").write_text(compact, encoding="utf-8", newline="\n")
+    # Installed as a package there is no docs folder, and the table below is still useful.
+    if DOCS.is_dir():
+        # The numbers behind every sentence of the documents.
+        (DOCS / "results.json").write_text(json.dumps(results, indent=1) + "\n", encoding="utf-8", newline="\n")
+        # Compact, because no person reads the weights.
+        compact = json.dumps(exported, separators=(",", ":")) + "\n"
+        # The page and the test of the page read this file.
+        (DOCS / "weights.json").write_text(compact, encoding="utf-8", newline="\n")
     # A short table for the terminal.
     print(f"{'forecast':<10}{'log loss':>10}{'accuracy':>10}   difference to adopted (95% interval)")
     # One line for each model.

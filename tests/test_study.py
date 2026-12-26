@@ -10,6 +10,9 @@ What it returns: nothing; a failed assertion stops the CI.
 # The committed results.
 import json
 
+# Paths are the type of the temporary folder.
+from pathlib import Path
+
 # Nested results have mixed types.
 from typing import Any
 
@@ -128,6 +131,30 @@ def test_a_shuffled_test_flatters_the_model(committed: Any) -> None:
     """The gain from shuffling is real: its interval is over zero."""
     # Lower end of the interval.
     assert committed["shuffled_gain"][1] > 0.0
+
+
+# Without the repository around it, the package has no docs folder.
+def test_the_study_runs_outside_the_repository(
+    # Replaces the folder and the slow run.
+    monkeypatch: pytest.MonkeyPatch,
+    # An empty place on the disk.
+    tmp_path: Path,
+    # Catches the printed table.
+    capsys: pytest.CaptureFixture[str],
+    # Stands in for the results of a full run.
+    committed: Any,
+) -> None:
+    """The table is printed, and no folder is created."""
+    # A folder that does not exist, as after a normal install.
+    monkeypatch.setattr(study, "DOCS", tmp_path / "docs")
+    # The full run takes a minute and is not the subject here.
+    monkeypatch.setattr(study, "run", lambda: (committed, {}))
+    # This crashed when it tried to write the files.
+    study.main()
+    # The answer of the project is on the screen.
+    assert "Best possible accuracy" in capsys.readouterr().out
+    # Nothing was written.
+    assert not (tmp_path / "docs").exists()
 
 
 # A guard for the helper above, because a helper that always agrees proves nothing.
