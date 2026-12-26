@@ -1,32 +1,66 @@
+# The tool that turns the source folder into an installable package.
 [build-system]
-requires = ["setuptools>=77"]
+# License as a plain text needs version 77 or newer; wheel is listed for the offline build.
+requires = ["setuptools>=77", "wheel"]
+# The standard builder, with no plugins.
 build-backend = "setuptools.build_meta"
 
+# What a person sees with `pip show lol-win`.
 [project]
+# The name of the first version, kept for its readers.
 name = "lol-win"
-version = "1.0.0"
-description = "How much of a match is decided before it starts?"
+# Two, because the old functions and their results are gone.
+version = "2.0.0"
+# The question of the project in one line.
+description = "How much of a match is decided by the draft, answered with calibrated chances and intervals"
+# The first page is also the description of the package.
 readme = "README.md"
-requires-python = ">=3.11"
+# The type statement used in the code needs 3.12.
+requires-python = ">=3.12"
+# Same licence as the file LICENSE.
 license = "MIT"
-authors = [{ name = "Sophie Pyxis" }]
-dependencies = ["numpy>=2", "pandas>=2.2", "scikit-learn>=1.5"]
+# Both authors, as in the licence; the first version named only one of them here.
+authors = [{ name = "Mário Vasconcelos" }, { name = "Sophie Pyxis" }]
+# One library for arrays; everything else is in the standard library.
+dependencies = ["numpy>=2.4"]
 
+# Tools for people who change the code.
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.8"]
+# Tests, style and types; the versions are fixed in requirements.lock.
+dev = ["pytest>=8", "ruff>=0.8", "mypy>=1.13"]
 
-[project.scripts]
-lol-win = "lol_win.model:main"
-
+# Where the package lives.
 [tool.setuptools.packages.find]
+# A src folder makes sure that tests use the installed package.
 where = ["src"]
 
+# Settings of the test runner.
 [tool.pytest.ini_options]
+# Only this folder holds tests, so the search is fast.
 testpaths = ["tests"]
+# The documentation tools are scripts, not a package, so tests need their folder.
+pythonpath = ["tools"]
 
+# Settings of the style checker.
 [tool.ruff]
-line-length = 100
-src = ["src", "tests"]
+# Wide enough for a line and its reason.
+line-length = 120
 
+# Which mistakes stop the build.
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+# Errors, imports, modern syntax, likely bugs, simpler forms, comprehensions, and clean returns.
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
+
+# One exception, with its reason.
+[tool.ruff.lint.per-file-ignores]
+# tasks.py is started by any Python, so it must tell an old one that it is too old.
+"tasks.py" = ["UP036"]
+
+# Settings of the type checker.
+[tool.mypy]
+# The strict set refuses functions without types.
+strict = true
+# Code, tools and tests follow the same rule.
+files = ["src", "tools", "tests"]
+# A list works on every system, where a text with colons would fail on Windows.
+mypy_path = ["src", "tools"]
