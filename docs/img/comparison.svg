@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 458" width="760" role="img" aria-labelledby="comparison-t comparison-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="comparison-t">Three strength models tie; pair effects win by a hair, and 41% of the way to the truth stays open</title>
+<desc id="comparison-d">Differences to the adopted model: Side only, no draft +0.0112 (+0.0076 to +0.0149); First version, in time order +0.0009 (−0.0004 to +0.0022); Elo rating +0.0002 (−0.0007 to +0.0010); Bradley-Terry with doubt (adopted) +0.0000 (+0.0000 to +0.0000); The same plus 870 pair effects −0.0008 (−0.0013 to −0.0002); Knowing the true chances −0.0077 (−0.0104 to −0.0051)</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="458" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Three strength models tie; pair effects win by a hair, and 41% of the way to the</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">truth stays open</text>
+<g transform="translate(0 78)">
+<path d="M478.6 10.0L478.6 270.0" stroke="#6ee7b7" stroke-width="1.6" stroke-dasharray="6 5" stroke-opacity=".8"/>
+<text x="20" y="35" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">Side only, no draft</text>
+<path d="M597.4 30.0H713.3M597.4 25.0v10M713.3 25.0v10" stroke="#a1a1aa" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="655.4" cy="30.0" r="5" fill="#a1a1aa"/>
+<text x="20" y="79" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">First version, in time order</text>
+<path d="M472.4 74.0H513.6M472.4 69.0v10M513.6 69.0v10" stroke="#c084fc" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="493.0" cy="74.0" r="5" fill="#c084fc"/>
+<text x="20" y="123" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">Elo rating</text>
+<path d="M467.6 118.0H494.9M467.6 113.0v10M494.9 113.0v10" stroke="#c084fc" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="481.2" cy="118.0" r="5" fill="#c084fc"/>
+<text x="20" y="167" font-size="14" font-weight="700" fill="#f2f4f3" text-anchor="start">Bradley-Terry with doubt (adopted)</text>
+<path d="M478.6 162.0H478.6M478.6 157.0v10M478.6 157.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="478.6" cy="162.0" r="5" fill="#6ee7b7"/>
+<text x="20" y="211" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">The same plus 870 pair effects</text>
+<path d="M457.7 206.0H475.0M457.7 201.0v10M475.0 201.0v10" stroke="#c084fc" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="466.3" cy="206.0" r="5" fill="#c084fc"/>
+<text x="20" y="255" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">Knowing the true chances</text>
+<path d="M315.6 250.0H398.9M315.6 245.0v10M398.9 245.0v10" stroke="#facc15" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="357.3" cy="250.0" r="5" fill="#facc15"/>
+<text x="321.429" y="294" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">−0.010</text>
+<text x="400" y="294" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">−0.005</text>
+<text x="478.571" y="294" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0.000</text>
+<text x="557.143" y="294" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0.005</text>
+<text x="635.714" y="294" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0.010</text>
+<text x="714.286" y="294" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0.015</text>
+<text x="510" y="318" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">Difference in log loss to the adopted model</text>
+</g>
+<line x1="20" y1="422" x2="740" y2="422" stroke="#2a3036"/>
+<text x="20" y="442" font-size="13" fill="#b9c3ca">Chart of real results. Points are differences in log loss on the same matches, lines are 95% intervals. Left is better.</text>
+</svg>

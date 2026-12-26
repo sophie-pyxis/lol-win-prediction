@@ -68,6 +68,8 @@ small { color: var(--soft); font-size: .875rem; }
 table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; font-variant-numeric: tabular-nums; }
 /* A thin line between rows guides the eye. */
 th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--line); }
+/* A number must never break in the middle; a wide table scrolls instead. */
+th, td { overflow-wrap: normal; }
 /* Header cells are softer than the data. */
 th { color: var(--soft); font-weight: 600; }
 /* One closed block per file. */

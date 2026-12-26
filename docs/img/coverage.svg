@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" role="img" aria-labelledby="coverage-t coverage-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="coverage-t">For popular champions a “95%” interval holds the truth only 86% of the time</title>
+<desc id="coverage-d">rare: 93.8% (92.7% to 94.8%) with pair effects, 96.8% (96.0% to 97.6%) without; middle: 91.1% (89.9% to 92.4%) with pair effects, 97.0% (96.1% to 97.8%) without; popular: 86.5% (84.9% to 88.0%) with pair effects, 96.8% (96.0% to 97.6%) without</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="412" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">For popular champions a “95%” interval holds the truth only 86% of the time</text>
+<g transform="translate(0 54)">
+<path d="M602.5 0.0L602.5 226.0" stroke="#facc15" stroke-width="1.6" stroke-dasharray="6 5" stroke-opacity=".8"/>
+<text x="20" y="38" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Rare champions</text>
+<text x="20" y="58" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">about 668 games</text>
+<path d="M626.4 30.0H663.2M626.4 25.0v10M663.2 25.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="644.8" cy="30.0" r="5" fill="#6ee7b7"/>
+<path d="M549.0 56.0H597.2M549.0 51.0v10M597.2 51.0v10" stroke="#f87171" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="573.1" cy="56.0" r="5" fill="#f87171"/>
+<text x="20" y="114" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Middle champions</text>
+<text x="20" y="134" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">about 1,646 games</text>
+<path d="M629.2 106.0H667.4M629.2 101.0v10M667.4 101.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="648.3" cy="106.0" r="5" fill="#6ee7b7"/>
+<path d="M481.9 132.0H542.2M481.9 127.0v10M542.2 127.0v10" stroke="#f87171" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="512.0" cy="132.0" r="5" fill="#f87171"/>
+<text x="20" y="190" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Popular champions</text>
+<text x="20" y="210" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">about 3,442 games</text>
+<path d="M626.4 182.0H663.2M626.4 177.0v10M663.2 177.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="644.8" cy="182.0" r="5" fill="#6ee7b7"/>
+<path d="M365.4 208.0H437.8M365.4 203.0v10M437.8 203.0v10" stroke="#f87171" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="401.6" cy="208.0" r="5" fill="#f87171"/>
+<text x="250" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">80%</text>
+<text x="367.5" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">85%</text>
+<text x="485" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">90%</text>
+<text x="602.5" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">95%</text>
+<text x="720" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">100%</text>
+<text x="485" y="272" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">Share of intervals that hold the truth, 200 seasons</text>
+</g>
+<line x1="20" y1="358" x2="740" y2="358" stroke="#2a3036"/>
+<text x="20" y="378" font-size="13" fill="#b9c3ca">Chart of real results. Mint: the game has no pair effects, as the model assumes. Red: it has them. The dashed line is</text>
+<text x="20" y="396" font-size="13" fill="#b9c3ca">the promise.</text>
+</svg>

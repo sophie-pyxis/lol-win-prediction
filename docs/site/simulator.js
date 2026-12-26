@@ -28,11 +28,11 @@ function predict(moment, blue, red) {
 }
 
 // The hidden rules of the simulated game, with pair effects that the model does not know.
-function truth(world, blue, red) {
+function truth(world, strength, blue, red) {
   // The side advantage and the ten strengths.
   let logit = world.side;
   // Champions add to their own side.
-  for (let seat = 0; seat < 5; seat += 1) logit += world.strength[blue[seat]] - world.strength[red[seat]];
+  for (let seat = 0; seat < 5; seat += 1) logit += strength[blue[seat]] - strength[red[seat]];
   // Every position meets every other one.
   for (let one = 0; one < 5; one += 1) {
     // Each pair of team mates is counted once.
@@ -120,7 +120,7 @@ function startSimulator() {
     // The forecast of the model.
     const { chance, low, high } = predict(moment, teams.blue, teams.red);
     // The hidden truth.
-    const real = truth(data.truth, teams.blue, teams.red);
+    const real = truth(data.truth, moment.truth, teams.blue, teams.red);
     // Is the promise compatible with the truth?
     const verdict = real >= low && real <= high ? "The interval holds the truth." : "The interval misses the truth.";
     // One sentence with the whole answer.
@@ -148,7 +148,7 @@ function startSimulator() {
         // A champion without games has no win rate.
         const rate = moment.games[pick] ? percent(moment.win_rate[pick]) : "none";
         // The four cells of the row.
-        const cells = [`${data.names[pick]} (${side})`, moment.games[pick].toLocaleString("en-GB"), rate, `${points(centre)} (${points(centre - margin)} to ${points(centre + margin)})`];
+        const cells = [`${data.names[pick]} (${side})`, `${points(centre)} (${points(centre - margin)} to ${points(centre + margin)})`, moment.games[pick].toLocaleString("en-GB"), rate];
         // A new row at the end of the table.
         const row = find("work").insertRow();
         // textContent keeps names as text.

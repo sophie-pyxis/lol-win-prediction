@@ -426,8 +426,10 @@ def weights(matches: Matches, beliefs: list[Belief], world: World) -> dict[str, 
         belief = beliefs[patch].centred()
         # The history that was available then.
         past = matches.select(matches.patch <= patch)
+        # The truth of the same moment, because champions change later.
+        real = world.strength[patch]
         # Games and win rates of that history.
-        rows = ranking(past, beliefs[patch], world.strength[-1])
+        rows = ranking(past, beliefs[patch], real)
         # Short numbers keep the page light; the tests measure what the rounding costs.
         moments.append(
             # One moment of the season.
@@ -444,14 +446,14 @@ def weights(matches: Matches, beliefs: list[Belief], world: World) -> dict[str, 
                 "games": [row["games"] for row in rows],
                 # The naive ranking.
                 "win_rate": [round(row["win_rate"], 4) for row in rows],
+                # Lets the simulator show who was right; the model never reads it.
+                "truth": np.round(real - real.mean(), 5).tolist(),
             }
         )
-    # The truth lets the simulator show who was right.
+    # The part of the truth that never changes during the season.
     truth = {
         # The side advantage of the simulated game.
         "side": world.side,
-        # True strengths on the last patch, from the same average.
-        "strength": np.round(world.strength[-1] - world.strength[-1].mean(), 5).tolist(),
         # True effects of team mates.
         "synergy": np.round(world.synergy, 4).tolist(),
         # True effects of rivals.

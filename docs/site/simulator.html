@@ -1,4 +1,4 @@
-<p>Build two teams. The model answers with a chance, an interval and the work of each pick. The game is simulated, so the page also knows the true chance. Try the trap: fill blue with the five best win rates of the first patch, then compare the promise with the truth.</p>
+<p>Build two teams. The model answers with a chance, an interval and the work of each pick. The game is simulated, so the page also knows the true chance on the same patch. Try the trap: fill blue with the five best win rates after one patch, then let the model see all 12 patches. The same team loses much of its promise.</p>
 <div class="panel" id="draft">
 <div>
 <label for="moment">What the model has seen<select id="moment"></select></label>
@@ -10,8 +10,8 @@
 <div>
 <p role="status" aria-live="polite" id="answer"></p>
 <div id="gauge" aria-hidden="true"><i id="range"></i><i id="guess"></i><i id="real"></i></div>
-<p><small>Band: 95% interval for the chance. Mint line: the estimate. Gold line: the truth. The middle is 50%.</small></p>
-<div class="scroll" tabindex="0" role="group" aria-label="Work of each pick"><table><caption>What each pick adds for its own team, in points of chance from 50%, with its interval</caption><thead><tr><th scope="col">Pick</th><th scope="col">Games seen</th><th scope="col">Win rate</th><th scope="col">Adds</th></tr></thead><tbody id="work"></tbody></table></div>
+<p><small>Band: 95% interval for the chance. Mint line: the estimate. Gold line: the truth. The middle is 50%. In the table, a pick adds points for its own team, counted from an even match.</small></p>
+<div class="scroll" tabindex="0" role="group" aria-label="Work of each pick"><table><caption>Points of chance that each pick adds</caption><thead><tr><th scope="col">Pick</th><th scope="col">Adds (95% interval)</th><th scope="col">Games</th><th scope="col">Win rate</th></tr></thead><tbody id="work"></tbody></table></div>
 </div>
 </div>
 <style>
@@ -19,6 +19,8 @@
 #blue, #red { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem; }
 /* Selects fill their cell, so the names line up. */
 #draft select { width: 100%; }
+/* Names and percentages must not break in the middle on a phone; the box scrolls instead. */
+#work td, #draft th { white-space: nowrap; padding-inline: .45rem; }
 /* A quiet border groups the five picks of a team. */
 fieldset { border: 1px solid var(--line); border-radius: .8rem; margin: 0 0 1rem; min-width: 0; }
 /* The scale from 0% to 100%, with a mark in the middle. */

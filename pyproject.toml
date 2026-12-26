@@ -1,6 +1,6 @@
 # The tool that turns the source folder into an installable package.
 [build-system]
-# License as a plain text needs version 77 or newer; wheel is listed for the offline build.
+# A licence written as plain text needs version 77 or newer; wheel is listed for the offline build.
 requires = ["setuptools>=77", "wheel"]
 # The standard builder, with no plugins.
 build-backend = "setuptools.build_meta"
