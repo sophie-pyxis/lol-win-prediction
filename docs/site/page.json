@@ -1,0 +1,51 @@
+{
+ "title": "How much of a match is decided by the draft?",
+ "lead": "Very little. In a simulated five-against-five game, a perfect reader of drafts would name the winner in {ceiling0} of matches; the model reaches {accuracy0}. The useful answer is not the favourite but a calibrated chance with its interval. By Mário Vasconcelos and Sophie Pyxis. Not affiliated with Riot Games.",
+ "simulator": "Draft two teams",
+ "numbers": [
+  ["{ceiling}", "best possible accuracy from the draft alone", "results.json: ceiling_accuracy"],
+  ["{accuracy}", "accuracy of the adopted model on {matches} later matches", "results.json: scores"],
+  ["{rare0}", "of early win-rate tables put a rare champion first", "results.json: first_places"],
+  ["{popular0}", "real coverage of a “95%” interval for popular champions", "results.json: recovery"]
+ ],
+ "figures": [
+  ["ceiling", "The spread of champion strength sets the limit. A high accuracy says more about the game than about the model."],
+  ["time-order", "The first version mixed old and new matches. Now each patch is forecast from earlier patches only."],
+  ["sequence", "One patch as a conversation: drafts first, results later."],
+  ["states", "The model stores a bell curve for each champion. Its width is the doubt."],
+  ["containers", "Small modules with one job each. The truth takes the red path and never meets a model."],
+  ["comparison", "All forecasts on the same later matches. Elo, the first version and the adopted model cannot be told apart."],
+  ["reliability", "Promise against result. Favourites win a little less often than promised."],
+  ["trap", "A table sorted by win rate rewards small samples. The lower end of the interval does not."],
+  ["forest", "Every champion at the end of the season, with the truth that only a simulation can show."],
+  ["coverage", "When pair effects exist and the model ignores them, its intervals are too short exactly where data is plentiful."],
+  ["decision", "Which model to use, with the measured gain at each step."]
+ ],
+ "facts": [
+  ["Best possible accuracy from the draft", "{ceiling}", "nobody can beat it on average"],
+  ["Share of the variance of the result that the draft explains", "{share}", "the rest is not in the draft"],
+  ["Calibration slope in this season", "{slope}", "1 is right"],
+  ["Calibration slope, average of {worlds} small seasons", "{slope_worlds}", "a mild exaggeration"],
+  ["Truth inside the interval, popular champions, game without pair effects", "{popular_clean}", "the promise is 95%"],
+  ["Truth inside the interval, popular champions, game with pair effects", "{popular}", "the promise is 95%"],
+  ["Best win rate after one patch belongs to a rare champion", "{rare}", "33% would be neutral"],
+  ["The same, ranking by the lower end of the interval", "{rare_low}", "33% would be neutral"],
+  ["Log loss hidden by a shuffled test", "{shuffled}", "same settings, same matches"],
+  ["Side advantage of blue, true value {side_truth}", "{side}", "in this season the interval misses"]
+ ],
+ "decisions": [
+  ["0001", "One row per match.", "Ten rows of one match are not ten facts.", "0001-one-row-per-match.md"],
+  ["0004", "Typed keys and counted refusals.", "A wrong key must not pass the type check, and a lost match must be seen.", "0004-typed-keys-and-counted-refusals.md"],
+  ["0005", "A belief for each champion, updated patch by patch.", "Rankings need intervals, and the game changes.", "0005-dynamic-bradley-terry.md"],
+  ["0006", "Test in time order and judge by log loss.", "A shuffled test shows the future to the model.", "0006-time-order-and-proper-scores.md"],
+  ["0007", "No pair effects in the adopted model.", "The gain is real and too small for 870 more numbers.", "0007-no-pair-effects.md"],
+  ["0008", "Only simulated matches.", "The truth is known, and no data licence is needed.", "0008-simulated-matches-only.md"]
+ ],
+ "limits": [
+  "All matches are simulated. No number here describes League of Legends or any other real game.",
+  "The spread of strengths, the drift and the pair effects are assumptions. Another choice gives another ceiling.",
+  "Players, roles, bans and pick order are not modelled. Published work reaches about 75% when it adds the experience of each player with the champion.",
+  "The intervals are too short for popular champions when pair effects exist. This is measured, not repaired.",
+  "Matches are independent here. In real data the same players return, and the intervals would have to be wider."
+ ]
+}

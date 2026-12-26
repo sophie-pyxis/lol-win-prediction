@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 548" width="760" role="img" aria-labelledby="decision-t decision-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="decision-t">Comece com uma força por campeão; inclua pares só quando um teste em ordem de tempo mandar</title>
+<desc id="decision-d">Sem precisar de intervalo: Elo. Poucas partidas para pares: Bradley-Terry com dúvida. Nos outros casos, teste os pares.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="548" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Comece com uma força por campeão; inclua pares só quando um teste em</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">ordem de tempo mandar</text>
+<g transform="translate(0 78)">
+<path d="M340 50L480 50" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 50) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-0.00s" repeatCount="indefinite" path="M340 50L480 50"/></circle>
+<path d="M190 90L190 160" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(190 160) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M190 90L190 160"/></circle>
+<path d="M340 205L480 205" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 205) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-0.80s" repeatCount="indefinite" path="M340 205L480 205"/></circle>
+<path d="M190 250L190 320" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(190 320) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M190 250L190 320"/></circle>
+<path d="M340 365L480 365" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 365) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-1.60s" repeatCount="indefinite" path="M340 365L480 365"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="40" y="10" width="300" height="80" rx="12" fill="#14181b"/>
+<rect x="40" y="10" width="300" height="80" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="46" y="20" width="4" height="60" rx="2" fill="#c084fc"/>
+</g>
+<text x="60" y="45" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Uma chance sem intervalo já</text>
+<text x="60" y="64" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">basta?</text>
+<path transform="translate(309 20) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="480" y="10" width="250" height="80" rx="12" fill="#14181b"/>
+<rect x="480" y="10" width="250" height="80" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="486" y="20" width="4" height="60" rx="2" fill="#fb923c"/>
+</g>
+<text x="500" y="46" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Rating Elo</text>
+<text x="500" y="65" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">empata aqui, sem intervalos</text>
+<path transform="translate(699 20) scale(.85)" d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="40" y="160" width="300" height="90" rx="12" fill="#14181b"/>
+<rect x="40" y="160" width="300" height="90" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="46" y="170" width="4" height="70" rx="2" fill="#c084fc"/>
+</g>
+<text x="60" y="191.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Você tem 1.000 partidas por</text>
+<text x="60" y="210.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">patch?</text>
+<text x="60" y="229.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">para 30 campeões</text>
+<path transform="translate(309 170) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="480" y="160" width="250" height="90" rx="12" fill="#14181b"/>
+<rect x="480" y="160" width="250" height="90" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="486" y="170" width="4" height="70" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="500" y="183" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Bradley-Terry com</text>
+<text x="500" y="202" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">dúvida</text>
+<text x="500" y="221" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">com 300, os pares mudaram a log</text>
+<text x="500" y="238" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">loss em +0,0006</text>
+<path transform="translate(699 170) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="40" y="320" width="300" height="90" rx="12" fill="#14181b"/>
+<rect x="40" y="320" width="300" height="90" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="46" y="330" width="4" height="70" rx="2" fill="#c084fc"/>
+</g>
+<text x="60" y="351.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Os pares vencem nos patches</text>
+<text x="60" y="370.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">seguintes?</text>
+<text x="60" y="389.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">e o ganho vale 870 números?</text>
+<path transform="translate(309 330) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="480" y="320" width="250" height="90" rx="12" fill="#14181b"/>
+<rect x="480" y="320" width="250" height="90" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="486" y="330" width="4" height="70" rx="2" fill="#facc15"/>
+</g>
+<text x="500" y="361" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Inclua efeitos de pares</text>
+<text x="500" y="380" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">com 1.000, mudaram em −0,0004</text>
+<path transform="translate(699 330) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="393.145" y="25" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="410" y="39.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+<rect x="197" y="115" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="214.115" y="129.5" font-size="13" fill="#f2f4f3" text-anchor="middle">não</text>
+<rect x="392.885" y="180" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="410" y="194.5" font-size="13" fill="#f2f4f3" text-anchor="middle">não</text>
+<rect x="197" y="275" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="213.855" y="289.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+<rect x="393.145" y="340" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="410" y="354.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+</g>
+<line x1="20" y1="512" x2="740" y2="512" stroke="#2a3036"/>
+<text x="20" y="532" font-size="13" fill="#b9c3ca">Decisão. Responda de cima para baixo. Violeta: pergunta. Caixas coloridas à direita: onde parar.</text>
+</svg>

@@ -50,7 +50,7 @@ def sigmoid(logit: Floats) -> Floats:
 class World:
     """The true strengths, hidden from the models and known to the tests."""
 
-    # The defaults are assumptions, chosen in advance and explained in ADR 0004.
+    # The defaults are assumptions, chosen in advance and explained in ADR 0008.
     def __init__(self, seed: int, spread: float = 0.12, drift: float = 0.03, pairs: float = 0.04) -> None:
         """Draw one world; spreads are standard deviations on the logit scale."""
         # One generator for each world makes every run repeatable.

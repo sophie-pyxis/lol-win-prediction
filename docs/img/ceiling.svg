@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 526" width="760" role="img" aria-labelledby="ceiling-t ceiling-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="ceiling-t">The first version scored 70% because champions as uneven as its own allow 73%</title>
-<desc id="ceiling-d">Line chart: spread 0.03 gives 52.9%, spread 0.06 gives 54.4%, spread 0.09 gives 56.1%, spread 0.12 gives 57.9%, spread 0.2 gives 62.4%, spread 0.3 gives 67.3%, spread 0.45 gives 73.2%</desc>
+<desc id="ceiling-d">spread 0.03 gives 52.9%; spread 0.06 gives 54.4%; spread 0.09 gives 56.1%; spread 0.12 gives 57.9%; spread 0.2 gives 62.4%; spread 0.3 gives 67.3%; spread 0.45 gives 73.2%</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}

@@ -1,16 +1,19 @@
 """Draw every figure and write the page, from the committed results.
 
-What it does: turns docs/results.json and docs/weights.json into docs/img/*.svg and docs/index.html.
+What it does: turns docs/results.json and docs/weights.json into figures and page.
 Who calls it: `python tasks.py docs` and `up`; tests/test_page.py calls build() and compares.
-What it returns: `build()` gives a dictionary of file name and text; `main()` writes the files.
+What it returns: `build()` gives a dictionary of path and text; `main()` writes both languages.
 
     results.json --+--> one function per figure --> check --> docs/img/*.svg --+
-                   |                                                           +--> docs/index.html
+                   |                                                           +--> docs/index.html, docs/pt/index.html
     weights.json --+--> simulator.html (weights inside) + simulator.js --------+
 """
 
 # Results and weights are stored as JSON.
 import json
+
+# sys gives the exit code that stops the CI.
+import sys
 
 # Paths work the same on all systems.
 from pathlib import Path
@@ -26,6 +29,9 @@ from page import Page, render
 
 # The opening scene has its own file, because it is long.
 from scene import scene
+
+# The language of figures and page, and sentences with numbers.
+from words import LANGUAGES, figures_folder, join, language, missing, page_file, tell
 
 # The documents folder is beside tools/.
 DOCS = Path(__file__).resolve().parents[1] / "docs"
@@ -92,7 +98,7 @@ def hero(results: dict[str, Any]) -> Figure:
     # A whole percentage is enough for a title.
     best = percent(results["ceiling_accuracy"], 0)
     # The finding with its number.
-    title = f"Even a perfect reader of drafts names the winner in only {best} of matches"
+    title = tell("Even a perfect reader of drafts names the winner in only {best} of matches", best=best)
     # What the picture shows, for people who do not see it.
     alt = "Two mirrored constellations of five abstract sigils face each other over a glowing river, joined by threads."
     # The key explains the picture in one line.
@@ -115,11 +121,16 @@ def ceiling_chart(results: dict[str, Any]) -> Figure:
     # The last point is the first version.
     old = rows[-1]
     # The finding compares the two worlds.
-    title = f"The first version scored 70% because champions as uneven as its own allow {percent(old['accuracy'], 0)}"
+    title = tell(
+        # The number at the end is measured, and the first one is quoted from version 1.
+        "The first version scored 70% because champions as uneven as its own allow {best}",
+        # A whole percentage is enough for a title.
+        best=percent(old["accuracy"], 0),
+    )
     # How to read the axes.
     how = "The line is the accuracy of someone who knows every true chance. No model can beat it on average."
     # All values in words.
-    alt = "Line chart: " + ", ".join(f"spread {row['spread']} gives {percent(row['accuracy'])}" for row in rows)
+    alt = join([tell("spread {x} gives {y}", x=str(row["spread"]), y=percent(row["accuracy"])) for row in rows])
     # A tall canvas for one line.
     figure = Figure("ceiling", title, "Chart of real results", how, alt, 380)
     # The plot area.
@@ -141,11 +152,13 @@ def ceiling_chart(results: dict[str, Any]) -> Figure:
         # The words stay on the free side of the line.
         anchor, shift = ("start", 14) if kind == "core" else ("end", -14)
         # The name and the value.
-        text = f"{words}: {percent(row['accuracy'])}"
+        text = tell("{name}: {value}", name=words, value=percent(row["accuracy"]))
         # Below the line for ours and above it for the old one.
         figure.text(px + shift, py + (24 if kind == "core" else -8), text, 14, KINDS[kind], True, anchor)
     # What the spread of this version means for a player.
-    words = f"At 0.12 a champion one step over the average wins {percent(ours['typical_win_rate'], 0)} of its matches."
+    typical = percent(ours["typical_win_rate"], 0)
+    # One sentence turns the scale into something a player knows.
+    words = tell("At 0.12 a champion one step over the average wins {share} of its matches.", share=typical)
     # Placed in the empty corner.
     figure.text(x + w, y + h - 14, words, 13, INK_SOFT, anchor="end")
     # Ready to be checked and written.
@@ -158,7 +171,12 @@ def before_after(results: dict[str, Any]) -> Figure:
     # The measured flattery.
     flattery = results["shuffled_gain"][0]
     # The finding with its number.
-    title = f"A shuffled test hides {flattery:.4f} of log loss, because the model has already seen the future"
+    title = tell(
+        # The reason is part of the title, because the number alone says little.
+        "A shuffled test hides {loss} of log loss, because the model has already seen the future",
+        # Four digits, as in the tables.
+        loss=f"{flattery:.4f}",
+    )
     # How to read the two rows.
     how = "Each square is a patch in time order. Violet: used to learn. Lime: used to choose. Gold: used to test."
     # Both parts in words.
@@ -361,19 +379,29 @@ def comparison(results: dict[str, Any]) -> Figure:
     # The scores of all models.
     scores = results["scores"]
     # Three simple models that cannot be told apart, and one that can.
-    title = "Three strength models tie; pair effects win by a hair, and a third of the way to the truth stays open"
     # The share of the way from "no draft" to "truth" that is still open.
     left = -scores["truth"]["against_adopted"][0]
     # The whole way.
     whole = scores["side"]["against_adopted"][0] + left
     # The title follows the measured share, so it can never be out of date.
-    title = title.replace("a third of the way", f"{percent(left / whole, 0)} of the way")
+    title = tell(
+        # Two findings in one sentence.
+        "Three strength models tie; pair effects win by a hair, and {share} of the way to the truth stays open",
+        # A whole percentage is enough for a title.
+        share=percent(left / whole, 0),
+    )
     # How to read the scale.
     how = "Points are differences in log loss on the same matches, lines are 95% intervals. Left is better."
     # All values in words.
-    parts = [f"{words} {gap(scores[name]['against_adopted'])}" for name, words in MODELS.items()]
-    # One sentence for a screen reader.
-    alt = "Differences to the adopted model: " + "; ".join(parts)
+    alt = join(
+        # One fact for each model.
+        [
+            # The name and the difference with its interval.
+            tell("{name}: {value}", name=words, value=gap(scores[name]["against_adopted"]))
+            # In the order of the rows.
+            for name, words in MODELS.items()
+        ]
+    )
     # One row for each model.
     figure = Figure("comparison", title, "Chart of real results", how, alt, 330)
     # The scale from -0.012 to +0.016.
@@ -417,11 +445,16 @@ def reliability(results: dict[str, Any]) -> Figure:
     # The slope with its interval.
     centre, low, high = results["slope"]["adopted"]
     # The finding is the exaggeration.
-    title = f"The model exaggerates a little here: calibration slope {centre:.2f}, interval {low:.2f} to {high:.2f}"
+    title = tell(
+        # The slope is explained on the page and in the sources.
+        "The model exaggerates a little here: calibration slope {slope}",
+        # The interval belongs to the number.
+        slope=f"{centre:.2f} ({low:.2f} to {high:.2f})",
+    )
     # How to read the diagonal.
     how = "Each point is a tenth of the test matches. On the dashed line, promise and result agree."
     # All values in words.
-    alt = "Promised and observed: " + "; ".join(f"{percent(p, 0)} and {ends(o, 0)}" for p, o in bins)
+    alt = join([tell("promised {p}, observed {o}", p=percent(p, 0), o=ends(o, 0)) for p, o in bins])
     # A square plot.
     figure = Figure("reliability", title, "Chart of real results", how, alt, 430)
     # The plot area.
@@ -467,17 +500,34 @@ def trap(results: dict[str, Any]) -> Figure:
     # How often luck wins the naive table.
     lucky = percent(early["is_rare"]["win_rate"][0], 0)
     # The finding with its number.
-    title = f"After one patch, the best win rate belongs to a rare champion in {lucky} of seasons"
+    title = tell("After one patch, the best win rate belongs to a rare champion in {share} of seasons", share=lucky)
     # How to read the bars.
-    how = f"Shares of {results['worlds']} simulated seasons. One in three champions is rare: 33% is neutral."
+    how = tell(
+        # The neutral value keeps the reader from judging 33% as bad.
+        "Shares of {worlds} simulated seasons. One in three champions is rare: 33% is neutral.",
+        # The number of repeats behind each bar.
+        worlds=str(results["worlds"]),
+    )
     # The rules in words.
     rules = {"win_rate": "Highest win rate", "strength": "Highest estimate", "low": "Highest lower end"}
     # All values in words.
-    alt = "; ".join(
-        # Both shares for each rule.
-        f"{words}: rare {ends(early['is_rare'][name], 0)}, truly top five {ends(early['in_top5'][name], 0)}"
-        # In the order of the figure.
-        for name, words in rules.items()
+    alt = join(
+        # One fact for each rule.
+        [
+            # Both shares for the rule.
+            tell(
+                # The sentence is the same for each rule.
+                "{rule}: rare {rare}, truly top five {good}",
+                # The words of the bar.
+                rule=words,
+                # How often the winner is a rare champion.
+                rare=ends(early["is_rare"][name], 0),
+                # How often the winner deserves its place.
+                good=ends(early["in_top5"][name], 0),
+            )
+            # In the order of the figure.
+            for name, words in rules.items()
+        ]
     )
     # Two groups of three bars.
     figure = Figure("trap", title, "Failure and cure", how, alt, 300)
@@ -509,11 +559,27 @@ def forest(results: dict[str, Any]) -> Figure:
     # How many champions are clearly different from the average.
     clear = sum(row["strength"][1] > 0 or row["strength"][2] < 0 for row in rows)
     # The finding for somebody who reads tier lists.
-    title = f"After a whole season only {clear} of {len(rows)} champions are clearly better or worse than the average"
+    title = tell(
+        # "Clearly" means that the interval does not touch zero.
+        "After a whole season only {clear} of {all} champions are clearly better or worse than the average",
+        # Counted from the intervals above.
+        clear=str(clear),
+        # The size of the table.
+        all=str(len(rows)),
+    )
     # How to read the marks.
-    how = f"By win rate. Lines: 95% intervals. Gold: truth, inside {held} of {len(rows)}. Orange: under 2,500 games."
+    how = tell(
+        # The key names every mark of the figure.
+        "By win rate. Lines: 95% intervals. Gold: truth, inside {held} of {all}. Orange: under {few} games.",
+        # Counted from the truth.
+        held=str(held),
+        # The size of the table.
+        all=str(len(rows)),
+        # The border between rare and common.
+        few="2,500",
+    )
     # The ends of the table in words.
-    alt = f"{len(rows)} champions, from {rows[0]['name']} to {rows[-1]['name']}, with estimate, interval and truth."
+    alt = "Champions sorted by win rate, each one with its estimate, its interval and the truth."
     # One row for each champion.
     figure = Figure("forest", title, "Chart of real results", how, alt, 34 + 24 * len(rows) + 50)
     # The scale from -0.5 to +0.5.
@@ -576,17 +642,32 @@ def coverage(results: dict[str, Any]) -> Figure:
     # Popular champions with hidden pair effects.
     weak = results["recovery"]["coverage"]["popular"][0]
     # The finding with its number.
-    title = f"For popular champions a “95%” interval holds the truth only {percent(weak, 0)} of the time"
+    title = tell(
+        # The quotation marks say that the name of the interval is not kept.
+        "For popular champions a “95%” interval holds the truth only {share} of the time",
+        # A whole percentage is enough for a title.
+        share=percent(weak, 0),
+    )
     # How to read the two colours.
     how = "Mint: the game has no pair effects, as the model assumes. Red: it has them. The dashed line is the promise."
     # All values in words.
-    alt = "; ".join(
-        # Both cases for each group.
-        f"{group}: {ends(results['recovery']['coverage'][group])} with pair effects, "
-        # The case that the model assumes.
-        f"{ends(results['recovery_no_pairs']['coverage'][group])} without"
-        # From rare to popular.
-        for group in ("rare", "middle", "popular")
+    alt = join(
+        # One fact for each group.
+        [
+            # Both cases for the group.
+            tell(
+                # The sentence is the same for each group.
+                "{group}: {hidden} with pair effects, {clean} without",
+                # The same words as beside the points.
+                group=f"{group.capitalize()} champions",
+                # The game that the model does not expect.
+                hidden=ends(results["recovery"]["coverage"][group]),
+                # The game that the model assumes.
+                clean=ends(results["recovery_no_pairs"]["coverage"][group]),
+            )
+            # From rare to popular.
+            for group in ("rare", "middle", "popular")
+        ]
     )
     # Three groups with two rows each.
     figure = Figure("coverage", title, "Chart of real results", how, alt, 290)
@@ -610,7 +691,7 @@ def coverage(results: dict[str, Any]) -> Figure:
         # The name of the group.
         figure.text(20, level + 14, f"{group.capitalize()} champions", 14.5, INK, True)
         # The evidence behind it.
-        figure.text(20, level + 34, f"about {games:,.0f} games", 13, INK_SOFT)
+        figure.text(20, level + 34, tell("about {games} games", games=f"{games:,.0f}"), 13, INK_SOFT)
         # Two cases, one under the other.
         for shift, name, kind in ((6, "recovery_no_pairs", "core"), (32, "recovery", "risk")):
             # Value, low and high on the scale.
@@ -622,7 +703,7 @@ def coverage(results: dict[str, Any]) -> Figure:
         # Whole percentages keep the scale quiet.
         figure.text(place(mark), 248, percent(mark, 0), 13, INK_SOFT, anchor="middle")
     # The name of the scale.
-    scale = f"Share of intervals that hold the truth, {results['worlds']} seasons"
+    scale = tell("Share of intervals that hold the truth, {worlds} seasons", worlds=str(results["worlds"]))
     # Centred under its marks.
     figure.text(place(0.9), 272, scale, 13, INK_SOFT, anchor="middle")
     # Ready to be checked and written.
@@ -651,7 +732,7 @@ def decision(results: dict[str, Any]) -> Figure:
     # Same width as the other questions.
     figure.box("volume", 40, 160, 300, 90, "app", words, "for 30 champions", icon="database")
     # What the measurements say for small volumes.
-    small = f"at 300 pairs changed log loss by {-gains[300][0]:+.4f}"
+    small = tell("at 300, pairs changed log loss by {change}", change=f"{-gains[300][0]:+.4f}")
     # The adopted model.
     figure.box("simple", 480, 160, 250, 90, "core", "Bradley-Terry with doubt", small, icon="tick", focus=True)
     # The third question.
@@ -659,7 +740,7 @@ def decision(results: dict[str, Any]) -> Figure:
     # Same width as the other questions.
     figure.box("test", 40, 320, 300, 90, "app", words, "and is the gain worth 870 numbers?", icon="clock")
     # The rich model.
-    large = f"at 1,000 they changed it by {-gains[1000][0]:+.4f}".replace("-", "−")
+    large = tell("at 1,000 they changed it by {change}", change=f"{-gains[1000][0]:+.4f}".replace("-", "−"))
     # The last end.
     figure.box("pairs", 480, 320, 250, 90, "gold", "Add pair effects", large, icon="layers")
     # Yes: stop at Elo.
@@ -703,8 +784,8 @@ def score_rows(results: dict[str, Any]) -> list[list[str]]:
 SCORE_HEADER = ["Forecast", "Log loss", "Brier", "Accuracy (95% interval)", "Log loss against adopted"]
 
 
-# The words of the page live in a data file; only the numbers come from here.
-def words(results: dict[str, Any]) -> dict[str, Any]:
+# The texts of the page live in a data file; only the numbers come from here.
+def texts(results: dict[str, Any]) -> dict[str, Any]:
     """Return the texts of the page and the README tables, with every number filled in."""
     # Experiments with and without pair effects.
     with_pairs, without = results["recovery"], results["recovery_no_pairs"]
@@ -712,7 +793,7 @@ def words(results: dict[str, Any]) -> dict[str, Any]:
     rare = results["first_places"][0]["is_rare"]
     # The adopted model on the test patches.
     accuracy = results["scores"]["adopted"]["accuracy"][0]
-    # Names in braces in words.json are replaced by these texts.
+    # Names in braces in page.json are replaced by these texts.
     numbers = {
         # The limit of every model that sees only the draft.
         "ceiling": percent(results["ceiling_accuracy"]),
@@ -759,13 +840,17 @@ def words(results: dict[str, Any]) -> dict[str, Any]:
         if isinstance(value, list):
             # The same rule for each item.
             return [fill(item) for item in value]
-        # Everything else is a text; an unknown name stops the build with a KeyError.
-        return value.format(**numbers)
+        # One word is the name of a file or a single value, so there is no sentence to translate.
+        if " " not in value:
+            # `say` still changes the separators of the value.
+            return value.format(**numbers)
+        # Everything else is a sentence; an unknown name stops the build with a KeyError.
+        return tell(value, **numbers)
 
-    # The file with the words.
-    texts = json.loads((DOCS / "site" / "words.json").read_text(encoding="utf-8"))
+    # The file with the texts.
+    raw = json.loads((DOCS / "site" / "page.json").read_text(encoding="utf-8"))
     # Every section, filled in.
-    return {name: fill(value) for name, value in texts.items()}
+    return {name: fill(value) for name, value in raw.items()}
 
 
 # Header of the table of findings.
@@ -776,9 +861,14 @@ FACT_HEADER = ["Question", "Answer (95% interval)", "Note"]
 def page(results: dict[str, Any]) -> Page:
     """Return the content of the page."""
     # All texts with their numbers.
-    text = words(results)
+    text = texts(results)
     # The caption says which matches are behind the table.
-    scores = f"Forecasts on patches 7 to 12: {results['test_matches']:,} matches that no choice has seen"
+    scores = tell(
+        # The caption says which matches count.
+        "Forecasts on patches 7 to 12: {matches} matches that no choice has seen",
+        # The size of the test.
+        matches=f"{results['test_matches']:,}",
+    )
     # The folder of the decision records on the site of the code.
     records = f"{REPO}/blob/main/docs/adr"
     # Modules in the order in which a newcomer should read them.
@@ -810,9 +900,9 @@ def page(results: dict[str, Any]) -> Page:
     )
 
 
-# All documents as text, so a test can compare them without writing.
-def build(write: bool = True) -> dict[str, str]:
-    """Return every generated file by its path under docs/; write them when asked."""
+# All documents of one language as text, so a test can compare them without writing.
+def build(write: bool = True) -> dict[Path, str]:
+    """Return every generated file in the current language; write them when asked."""
     # The numbers behind all documents.
     results = json.loads((DOCS / "results.json").read_text(encoding="utf-8"))
     # Every figure, in reading order.
@@ -824,38 +914,52 @@ def build(write: bool = True) -> dict[str, str]:
         # What can go wrong, and the advice.
         *(trap(results), forest(results), coverage(results), decision(results)),
     ]
-    # svg() stops here when a figure is hard to read.
-    files = {f"img/{figure.name}.svg": figure.svg() for figure in figures}
+    # svg() stops here when a figure is hard to read, in any language.
+    files = {figures_folder() / f"{figure.name}.svg": figure.svg() for figure in figures}
     # The page reads the figures from the disk, so they are written first.
     if write:
-        # The folder may be missing in a new clone.
-        (DOCS / "img").mkdir(exist_ok=True)
+        # The folder of the second language may be new.
+        figures_folder().mkdir(parents=True, exist_ok=True)
         # One file for each figure.
-        for name, text in files.items():
+        for path, text in files.items():
             # The same line ends on every system.
-            (DOCS / name).write_text(text, encoding="utf-8", newline="\n")
+            path.write_text(text, encoding="utf-8", newline="\n")
     # The weights go inside the page, so that it opens without a server.
     weights = (DOCS / "weights.json").read_text(encoding="utf-8").strip()
     # The mark in simulator.html is replaced once.
-    files["index.html"] = render(page(results)).replace("{{WEIGHTS}}", weights)
+    files[page_file()] = render(page(results)).replace("WEIGHTS_JSON", weights)
     # The page is written last.
     if write:
+        # The Portuguese page has its own folder.
+        page_file().parent.mkdir(exist_ok=True)
         # The same line ends on every system.
-        (DOCS / "index.html").write_text(files["index.html"], encoding="utf-8", newline="\n")
+        page_file().write_text(files[page_file()], encoding="utf-8", newline="\n")
     # The caller can compare or ignore them.
     return files
 
 
 # The command line version.
-def main() -> None:
-    """Write all documents and say where the page is."""
-    # The number of files is a quick check for the reader.
-    print(f"{len(build())} files written.")
+def main() -> int:
+    """Write all documents in both languages, and say where the page is."""
+    # English first, because it is the default.
+    for code in LANGUAGES:
+        # Everything inside the block uses this language.
+        with language(code):
+            # The number of files is a quick check for the reader.
+            print(f"{code}: {len(build())} files written.")
+    # A half-translated page is a fault, so the build says what to add.
+    if missing:
+        # These lines can be copied into docs/site/words.json.
+        print(json.dumps(dict.fromkeys(missing, ""), indent=1, ensure_ascii=False))
+        # The code tells `tasks.py` that something is wrong.
+        return 1
     # A file address opens in any browser, with no server.
     print(f"Open this page: {(DOCS / 'index.html').as_uri()}")
+    # Zero means success for the shell.
+    return 0
 
 
 # Runs only as a script, never on import.
 if __name__ == "__main__":
-    # Draw everything and print the address of the page.
-    main()
+    # The exit code reaches tasks.py and the CI.
+    sys.exit(main())

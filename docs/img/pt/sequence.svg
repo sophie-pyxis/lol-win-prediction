@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 524" width="760" role="img" aria-labelledby="sequence-t sequence-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="sequence-t">A previsão de um patch é registrada antes de qualquer resultado dele ser lido</title>
+<desc id="sequence-d">Em cada patch o estudo envia drafts, recebe chances e só então envia resultados; o modelo aprende e soma dúvida.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="524" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">A previsão de um patch é registrada antes de qualquer resultado dele ser lido</text>
+<g transform="translate(0 54)">
+<line x1="126.667" y1="46" x2="126.667" y2="406" stroke="#c084fc" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="380" y1="46" x2="380" y2="406" stroke="#6ee7b7" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="633.333" y1="46" x2="633.333" y2="406" stroke="#bef264" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<path d="M126.667 98L380 98" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 98) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="3.62s" begin="-0.00s" repeatCount="indefinite" path="M126.667 98L380 98"/></circle>
+<path d="M380 144L126.667 144" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(126.667 144) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="3.62s" begin="-0.40s" repeatCount="indefinite" path="M380 144L126.667 144"/></circle>
+<path d="M126.667 190L633.333 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(633.333 190) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="7.24s" begin="-0.80s" repeatCount="indefinite" path="M126.667 190L633.333 190"/></circle>
+<path d="M633.333 236L126.667 236" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(126.667 236) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="7.24s" begin="-1.20s" repeatCount="indefinite" path="M633.333 236L126.667 236"/></circle>
+<path d="M126.667 282L380 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 282) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="3.62s" begin="-1.60s" repeatCount="indefinite" path="M126.667 282L380 282"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="41.6667" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="41.6667" y="0" width="170" height="46" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="47.6667" y="10" width="4" height="26" rx="2" fill="#c084fc"/>
+</g>
+<text x="61.6667" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Estudo</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="295" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="295" y="0" width="170" height="46" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="301" y="10" width="4" height="26" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="315" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Modelo de força</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="548.333" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="548.333" y="0" width="170" height="46" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="554.333" y="10" width="4" height="26" rx="2" fill="#bef264"/>
+</g>
+<text x="568.333" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Avaliação</text>
+<rect class="breathe" x="316.765" y="308" width="126.47" height="28" rx="8" fill="#14181b" stroke="#bef264"/>
+<text x="380" y="326.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">atualiza a crença</text>
+<rect class="breathe" x="279.52" y="354" width="200.96" height="28" rx="8" fill="#14181b" stroke="#bef264"/>
+<text x="380" y="372.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">soma dúvida para o patch t+1</text>
+<rect x="197.348" y="73" width="111.97" height="20" rx="6" fill="#0b0d0e"/>
+<text x="253.333" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">drafts do patch t</text>
+<rect x="175.573" y="119" width="155.52" height="20" rx="6" fill="#0b0d0e"/>
+<text x="253.333" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">chance de cada partida</text>
+<rect x="308.025" y="165" width="143.95" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">chances e resultados</text>
+<rect x="313.615" y="211" width="132.77" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">perda com intervalo</text>
+<rect x="182.528" y="257" width="141.61" height="20" rx="6" fill="#0b0d0e"/>
+<text x="253.333" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">resultados do patch t</text>
+</g>
+<line x1="20" y1="488" x2="740" y2="488" stroke="#2a3036"/>
+<text x="20" y="508" font-size="13" fill="#b9c3ca">Sequência. Leia de cima para baixo. Linhas cheias são chamadas, linhas tracejadas são respostas.</text>
+</svg>

@@ -67,17 +67,31 @@ function startSimulator() {
   const find = (id) => document.getElementById(id);
   // The first draft: an ordinary one, with five popular champions on each side.
   const teams = { blue: [14, 2, 5, 24, 0], red: [11, 20, 27, 4, 7] };
+  // The page exists in two languages, and this script serves both.
+  const language = document.documentElement.lang;
+  // Both sentences stand side by side, so a change in one is hard to forget in the other.
+  const say = (english, portuguese) => (language === "pt-BR" ? portuguese : english);
+  // One decimal with the separator of the language: 58.3 or 58,3.
+  const tenth = (value) => value.toLocaleString(language, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  // Style sheets need a point in every language, so places on the scale use this form.
+  const place = (value) => `${(100 * value).toFixed(1)}%`;
   // One decimal is enough for a chance.
-  const percent = (value) => `${(100 * value).toFixed(1)}%`;
+  const percent = (value) => `${tenth(100 * value)}%`;
   // Points of chance with a sign, for the work of a pick.
-  const points = (logit) => `${logit < 0 ? "−" : "+"}${Math.abs(100 * (sigmoid(logit) - 0.5)).toFixed(1)}`;
+  const points = (logit) => `${logit < 0 ? "−" : "+"}${tenth(Math.abs(100 * (sigmoid(logit) - 0.5)))}`;
+  // The names of the two sides, for labels and for the table.
+  const team = { blue: say("blue", "azul"), red: say("red", "vermelho") };
   // The moment chosen by the reader.
   const now = () => data.moments[Number(find("moment").value)];
 
   // One option for each moment of the season.
   data.moments.forEach((moment, index) => {
     // The words say how much history is behind the forecast.
-    const words = `${moment.patches} ${moment.patches === 1 ? "patch" : "patches"}, ${moment.matches.toLocaleString("en-GB")} matches`;
+    const matches = moment.matches.toLocaleString(language);
+    // One patch needs the singular in English; both languages use the same word.
+    const patches = `${moment.patches} ${moment.patches === 1 ? "patch" : "patches"}`;
+    // The full text of the option.
+    const words = `${patches}, ${matches} ${say("matches", "partidas")}`;
     // Option builds an element from plain text.
     find("moment").add(new Option(words, String(index)));
   });
@@ -89,7 +103,7 @@ function startSimulator() {
       // A native select works with the keyboard and on a phone.
       const select = document.createElement("select");
       // Screen readers need a name for each field.
-      select.setAttribute("aria-label", `${side} pick ${seat + 1}`);
+      select.setAttribute("aria-label", `${team[side]}, ${say("pick", "escolha")} ${seat + 1}`);
       // All champions are offered.
       data.names.forEach((name, pick) => select.add(new Option(name, String(pick))));
       // A new pick changes the draft.
@@ -97,11 +111,11 @@ function startSimulator() {
         // The number of the chosen champion.
         const pick = Number(select.value);
         // A champion can be picked once in a match, so the old owner takes ours.
-        for (const team of [teams.blue, teams.red]) {
+        for (const picks of [teams.blue, teams.red]) {
           // Where the champion is now, if it is in the draft.
-          const place = team.indexOf(pick);
+          const old = picks.indexOf(pick);
           // Exchange the two picks, so the draft is always legal.
-          if (place >= 0) team[place] = teams[side][seat];
+          if (old >= 0) picks[old] = teams[side][seat];
         }
         // The new pick takes its seat.
         teams[side][seat] = pick;
@@ -122,17 +136,23 @@ function startSimulator() {
     // The hidden truth.
     const real = truth(data.truth, moment.truth, teams.blue, teams.red);
     // Is the promise compatible with the truth?
-    const verdict = real >= low && real <= high ? "The interval holds the truth." : "The interval misses the truth.";
+    const held = real >= low && real <= high;
+    // The verdict in words, because colour alone is not enough.
+    const verdict = held ? say("The interval holds the truth.", "O intervalo contém a verdade.") : say("The interval misses the truth.", "O intervalo não contém a verdade.");
+    // The forecast with its interval.
+    const promise = say(`Blue wins with ${percent(chance)} (95% interval ${percent(low)} to ${percent(high)}).`, `O time azul vence com ${percent(chance)} (intervalo de 95%: ${percent(low)} a ${percent(high)}).`);
+    // What only a simulated game can tell.
+    const fact = say(`True chance: ${percent(real)}.`, `Chance verdadeira: ${percent(real)}.`);
     // One sentence with the whole answer.
-    find("answer").textContent = `Blue wins with ${percent(chance)} (95% interval ${percent(low)} to ${percent(high)}). True chance: ${percent(real)}. ${verdict}`;
+    find("answer").textContent = `${promise} ${fact} ${verdict}`;
     // The band starts at the lower end.
-    find("range").style.left = percent(low);
+    find("range").style.left = place(low);
     // And is as wide as the interval.
-    find("range").style.width = percent(high - low);
+    find("range").style.width = place(high - low);
     // The line of the estimate.
-    find("guess").style.left = percent(chance);
+    find("guess").style.left = place(chance);
     // The line of the truth.
-    find("real").style.left = percent(real);
+    find("real").style.left = place(real);
     // The table is written again from the start.
     find("work").replaceChildren();
     // Blue first, then red.
@@ -146,9 +166,9 @@ function startSimulator() {
         // Half of its interval.
         const margin = Z95 * Math.sqrt(moment.covariance[1 + pick][1 + pick]);
         // A champion without games has no win rate.
-        const rate = moment.games[pick] ? percent(moment.win_rate[pick]) : "none";
+        const rate = moment.games[pick] ? percent(moment.win_rate[pick]) : say("none", "nenhuma");
         // The four cells of the row.
-        const cells = [`${data.names[pick]} (${side})`, `${points(centre)} (${points(centre - margin)} to ${points(centre + margin)})`, moment.games[pick].toLocaleString("en-GB"), rate];
+        const cells = [`${data.names[pick]} (${team[side]})`, `${points(centre)} (${points(centre - margin)} ${say("to", "a")} ${points(centre + margin)})`, moment.games[pick].toLocaleString(language), rate];
         // A new row at the end of the table.
         const row = find("work").insertRow();
         // textContent keeps names as text.

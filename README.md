@@ -1,3 +1,5 @@
+**English** | [Português](README.pt-BR.md)
+
 ![Two mirrored constellations of five abstract sigils face each other over a glowing river](docs/img/hero.svg)
 
 # How much of a match is decided by the draft?
@@ -6,7 +8,7 @@
 
 **Not affiliated with Riot Games**, which does not endorse or sponsor this project. No real match, name, logo or picture of the game is used.
 
-**[Open the interactive page](https://sophie-pyxis.github.io/lol-win-prediction/)**: draft two teams, and see the chance, its interval and the truth.
+**[Open the interactive page](https://sophie-pyxis.github.io/lol-win-prediction/)**: draft two teams, and see the chance, its interval and the truth. It has a switch to Portuguese.
 
 ## In one minute
 

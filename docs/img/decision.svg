@@ -60,7 +60,7 @@
 </g>
 <text x="500" y="183" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Bradley-Terry with</text>
 <text x="500" y="202" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">doubt</text>
-<text x="500" y="221" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">at 300 pairs changed log loss by</text>
+<text x="500" y="221" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">at 300, pairs changed log loss by</text>
 <text x="500" y="238" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">+0.0006</text>
 <path transform="translate(699 170) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">

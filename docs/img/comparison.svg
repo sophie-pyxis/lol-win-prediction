@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 458" width="760" role="img" aria-labelledby="comparison-t comparison-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="comparison-t">Three strength models tie; pair effects win by a hair, and 41% of the way to the truth stays open</title>
-<desc id="comparison-d">Differences to the adopted model: Side only, no draft +0.0112 (+0.0076 to +0.0149); First version, in time order +0.0009 (−0.0004 to +0.0022); Elo rating +0.0002 (−0.0007 to +0.0010); Bradley-Terry with doubt (adopted) +0.0000 (+0.0000 to +0.0000); The same plus 870 pair effects −0.0008 (−0.0013 to −0.0002); Knowing the true chances −0.0077 (−0.0104 to −0.0051)</desc>
+<desc id="comparison-d">Side only, no draft: +0.0112 (+0.0076 to +0.0149); First version, in time order: +0.0009 (−0.0004 to +0.0022); Elo rating: +0.0002 (−0.0007 to +0.0010); Bradley-Terry with doubt (adopted): +0.0000 (+0.0000 to +0.0000); The same plus 870 pair effects: −0.0008 (−0.0013 to −0.0002); Knowing the true chances: −0.0077 (−0.0104 to −0.0051)</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}

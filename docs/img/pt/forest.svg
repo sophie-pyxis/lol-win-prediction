@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 950" width="760" role="img" aria-labelledby="forest-t forest-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="forest-t">Depois de uma temporada inteira, só 10 de 30 campeões são claramente melhores ou piores que a média</title>
+<desc id="forest-d">Campeões ordenados pela taxa de vitória, cada um com estimativa, intervalo e verdade.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="950" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Depois de uma temporada inteira, só 10 de 30 campeões são claramente</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">melhores ou piores que a média</text>
+<g transform="translate(0 78)">
+<path d="M495.0 24.0L495.0 754.0" stroke="#a1a1aa" stroke-width="1.6" stroke-dasharray="6 5" stroke-opacity=".8"/>
+<text x="20" y="14" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Campeão</text>
+<text x="160" y="14" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">Jogos</text>
+<text x="240" y="14" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">Vitórias</text>
+<text x="20" y="45" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Granite</text>
+<text x="160" y="45" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">2.067</text>
+<text x="240" y="45" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">55,5%</text>
+<path d="M539.3 40.0H672.6M539.3 35.0v10M672.6 35.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="606.0" cy="40.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(566.6 40) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="69" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Flint</text>
+<text x="160" y="69" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">1.304</text>
+<text x="240" y="69" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">54,1%</text>
+<path d="M478.8 64.0H632.9M478.8 59.0v10M632.9 59.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="555.9" cy="64.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(601.7 64) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="93" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Quartz</text>
+<text x="160" y="93" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">9.524</text>
+<text x="240" y="93" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">54,1%</text>
+<path d="M508.7 88.0H594.7M508.7 83.0v10M594.7 83.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="551.7" cy="88.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(522.3 88) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="117" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Pumice</text>
+<text x="160" y="117" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">5.667</text>
+<text x="240" y="117" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">54,0%</text>
+<path d="M501.1 112.0H599.8M501.1 107.0v10M599.8 107.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="550.5" cy="112.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(505.1 112) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="141" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Beryl</text>
+<text x="160" y="141" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">4.187</text>
+<text x="240" y="141" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">53,0%</text>
+<path d="M490.9 136.0H600.9M490.9 131.0v10M600.9 131.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="545.9" cy="136.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(519.3 136) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="165" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Feldspar</text>
+<text x="160" y="165" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">1.980</text>
+<text x="240" y="165" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">53,0%</text>
+<path d="M486.9 160.0H623.0M486.9 155.0v10M623.0 155.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="554.9" cy="160.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(562.1 160) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="189" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Kyanite</text>
+<text x="160" y="189" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">2.569</text>
+<text x="240" y="189" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">52,7%</text>
+<path d="M475.0 184.0H602.6M475.0 179.0v10M602.6 179.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="538.8" cy="184.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(451.4 184) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="213" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Fluorite</text>
+<text x="160" y="213" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">4.608</text>
+<text x="240" y="213" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">52,3%</text>
+<path d="M504.8 208.0H610.6M504.8 203.0v10M610.6 203.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="557.7" cy="208.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(574.8 208) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="237" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Obsidian</text>
+<text x="160" y="237" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">5.827</text>
+<text x="240" y="237" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">52,3%</text>
+<path d="M492.2 232.0H591.8M492.2 227.0v10M591.8 227.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="542.0" cy="232.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(529.0 232) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="261" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Cobalt</text>
+<text x="160" y="261" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">7.456</text>
+<text x="240" y="261" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">52,1%</text>
+<path d="M473.6 256.0H564.1M473.6 251.0v10M564.1 251.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="518.9" cy="256.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(484.2 256) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="285" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Gypsum</text>
+<text x="160" y="285" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">17.144</text>
+<text x="240" y="285" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">52,0%</text>
+<path d="M487.7 280.0H558.0M487.7 275.0v10M558.0 275.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="522.9" cy="280.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(499.3 280) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="309" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Calcite</text>
+<text x="160" y="309" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">8.432</text>
+<text x="240" y="309" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">51,9%</text>
+<path d="M497.6 304.0H586.1M497.6 299.0v10M586.1 299.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="541.9" cy="304.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(578.3 304) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="333" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Zircon</text>
+<text x="160" y="333" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">1.477</text>
+<text x="240" y="333" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">51,6%</text>
+<path d="M480.5 328.0H591.6M480.5 323.0v10M591.6 323.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="536.0" cy="328.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(543.9 328) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="357" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Basalt</text>
+<text x="160" y="357" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">9.528</text>
+<text x="240" y="357" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">51,3%</text>
+<path d="M477.5 352.0H562.5M477.5 347.0v10M562.5 347.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="520.0" cy="352.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(508.5 352) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="381" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Opal</text>
+<text x="160" y="381" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">9.086</text>
+<text x="240" y="381" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">50,6%</text>
+<path d="M453.9 376.0H539.8M453.9 371.0v10M539.8 371.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="496.9" cy="376.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(484.2 376) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="405" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Hematite</text>
+<text x="160" y="405" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">2.865</text>
+<text x="240" y="405" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">49,9%</text>
+<path d="M411.0 400.0H534.3M411.0 395.0v10M534.3 395.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="472.6" cy="400.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(438.6 400) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="429" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Amber</text>
+<text x="160" y="429" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">3.430</text>
+<text x="240" y="429" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">49,9%</text>
+<path d="M468.3 424.0H583.7M468.3 419.0v10M583.7 419.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="526.0" cy="424.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(513.3 424) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="453" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Olivine</text>
+<text x="160" y="453" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">5.634</text>
+<text x="240" y="453" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">49,7%</text>
+<path d="M445.6 448.0H545.8M445.6 443.0v10M545.8 443.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="495.7" cy="448.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(523.9 448) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="477" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Pyrite</text>
+<text x="160" y="477" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">5.594</text>
+<text x="240" y="477" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">49,1%</text>
+<path d="M446.1 472.0H546.4M446.1 467.0v10M546.4 467.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="496.2" cy="472.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(489.2 472) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="501" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Agate</text>
+<text x="160" y="501" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">11.335</text>
+<text x="240" y="501" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">48,5%</text>
+<path d="M443.9 496.0H524.2M443.9 491.0v10M524.2 491.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="484.0" cy="496.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(487.2 496) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="525" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Mica</text>
+<text x="160" y="525" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">11.122</text>
+<text x="240" y="525" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">48,2%</text>
+<path d="M447.9 520.0H529.0M447.9 515.0v10M529.0 515.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="488.5" cy="520.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(473.5 520) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="549" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Marble</text>
+<text x="160" y="549" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">2.649</text>
+<text x="240" y="549" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">47,7%</text>
+<path d="M382.1 544.0H505.3M382.1 539.0v10M505.3 539.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="443.7" cy="544.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(461.4 544) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="573" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Galena</text>
+<text x="160" y="573" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">14.683</text>
+<text x="240" y="573" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">47,1%</text>
+<path d="M449.1 568.0H522.7M449.1 563.0v10M522.7 563.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="485.9" cy="568.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(494.4 568) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="597" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Dolomite</text>
+<text x="160" y="597" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">8.536</text>
+<text x="240" y="597" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">47,1%</text>
+<path d="M414.6 592.0H503.5M414.6 587.0v10M503.5 587.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="459.1" cy="592.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(470.2 592) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="621" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Topaz</text>
+<text x="160" y="621" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">6.273</text>
+<text x="240" y="621" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">46,9%</text>
+<path d="M332.7 616.0H430.1M332.7 611.0v10M430.1 611.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="381.4" cy="616.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(404.3 616) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="645" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Garnet</text>
+<text x="160" y="645" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">2.227</text>
+<text x="240" y="645" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">46,6%</text>
+<path d="M371.2 640.0H501.9M371.2 635.0v10M501.9 635.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="436.6" cy="640.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(452.2 640) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="669" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Onyx</text>
+<text x="160" y="669" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">1.021</text>
+<text x="240" y="669" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">46,0%</text>
+<path d="M328.8 664.0H493.5M328.8 659.0v10M493.5 659.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="411.2" cy="664.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(454.1 664) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="693" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Coral</text>
+<text x="160" y="693" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">8.881</text>
+<text x="240" y="693" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">45,7%</text>
+<path d="M347.0 688.0H434.1M347.0 683.0v10M434.1 683.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="390.6" cy="688.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(441.2 688) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="717" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Halite</text>
+<text x="160" y="717" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">1.136</text>
+<text x="240" y="717" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">44,2%</text>
+<path d="M310.2 712.0H469.2M310.2 707.0v10M469.2 707.0v10" stroke="#fb923c" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="389.7" cy="712.0" r="5" fill="#fb923c"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(450.7 712) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="20" y="741" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">Jasper</text>
+<text x="160" y="741" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">3.358</text>
+<text x="240" y="741" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">43,8%</text>
+<path d="M291.5 736.0H406.9M291.5 731.0v10M406.9 731.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="349.2" cy="736.0" r="5" fill="#6ee7b7"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(365.2 736) rotate(45)" fill="#facc15" stroke="#0b0d0e"/>
+<text x="307" y="774" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">−0,4</text>
+<text x="401" y="774" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">−0,2</text>
+<text x="495" y="774" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0,0</text>
+<text x="589" y="774" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0,2</text>
+<text x="683" y="774" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">+0,4</text>
+<text x="495" y="796" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">Força em relação à média (escala logit)</text>
+</g>
+<line x1="20" y1="896" x2="740" y2="896" stroke="#2a3036"/>
+<text x="20" y="916" font-size="13" fill="#b9c3ca">Gráfico de resultados reais. Por taxa de vitória. Linhas: intervalos de 95%. Dourado: verdade, dentro de 28 de 30.</text>
+<text x="20" y="934" font-size="13" fill="#b9c3ca">Laranja: menos de 2.500 jogos.</text>
+</svg>

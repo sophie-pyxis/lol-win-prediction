@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0001-one-row-per-match.md)
+
 # 0001: One row per match
 
 **Status:** accepted, confirmed in version 2 | **Architects:** Mário Vasconcelos and Sophie Pyxis

@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0004-typed-keys-and-counted-refusals.md)
+
 # 0004: Typed keys and counted refusals
 
 **Status:** accepted, supersedes [0002](0002-validated-join.md) | **Architect:** Sophie Pyxis

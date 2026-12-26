@@ -1,3 +1,5 @@
+**English** | [Português](pt-BR/references.md)
+
 # Sources
 
 Checked on 26 December 2026. Some publishers refuse automated readers; for these, the last column names the record where title, authors and venue were confirmed.

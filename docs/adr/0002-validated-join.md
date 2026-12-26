@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0002-validated-join.md)
+
 # 0002: Joins declare what they expect
 
 **Status:** superseded by [0004](0004-typed-keys-and-counted-refusals.md) | **Architect:** Sophie Pyxis

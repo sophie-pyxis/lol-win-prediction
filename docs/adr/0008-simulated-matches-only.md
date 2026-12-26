@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0008-simulated-matches-only.md)
+
 # 0008: Only simulated matches, with invented champions
 
 **Status:** accepted | **Architect:** Sophie Pyxis

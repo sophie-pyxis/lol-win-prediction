@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 436" width="760" role="img" aria-labelledby="coverage-t coverage-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="coverage-t">Para campeões populares, um intervalo “de 95%” contém a verdade só 86% das vezes</title>
+<desc id="coverage-d">Campeões raros: 93,8% (92,7% a 94,8%) com efeitos de pares, 96,8% (96,0% a 97,6%) sem; Campeões médios: 91,1% (89,9% a 92,4%) com efeitos de pares, 97,0% (96,1% a 97,8%) sem; Campeões populares: 86,5% (84,9% a 88,0%) com efeitos de pares, 96,8% (96,0% a 97,6%) sem</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="436" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Para campeões populares, um intervalo “de 95%” contém a verdade só 86%</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">das vezes</text>
+<g transform="translate(0 78)">
+<path d="M602.5 0.0L602.5 226.0" stroke="#facc15" stroke-width="1.6" stroke-dasharray="6 5" stroke-opacity=".8"/>
+<text x="20" y="38" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Campeões raros</text>
+<text x="20" y="58" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">cerca de 668 jogos</text>
+<path d="M626.4 30.0H663.2M626.4 25.0v10M663.2 25.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="644.8" cy="30.0" r="5" fill="#6ee7b7"/>
+<path d="M549.0 56.0H597.2M549.0 51.0v10M597.2 51.0v10" stroke="#f87171" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="573.1" cy="56.0" r="5" fill="#f87171"/>
+<text x="20" y="114" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Campeões médios</text>
+<text x="20" y="134" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">cerca de 1.646 jogos</text>
+<path d="M629.2 106.0H667.4M629.2 101.0v10M667.4 101.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="648.3" cy="106.0" r="5" fill="#6ee7b7"/>
+<path d="M481.9 132.0H542.2M481.9 127.0v10M542.2 127.0v10" stroke="#f87171" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="512.0" cy="132.0" r="5" fill="#f87171"/>
+<text x="20" y="190" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Campeões populares</text>
+<text x="20" y="210" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">cerca de 3.442 jogos</text>
+<path d="M626.4 182.0H663.2M626.4 177.0v10M663.2 177.0v10" stroke="#6ee7b7" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="644.8" cy="182.0" r="5" fill="#6ee7b7"/>
+<path d="M365.4 208.0H437.8M365.4 203.0v10M437.8 203.0v10" stroke="#f87171" stroke-width="2.2" stroke-opacity=".75"/>
+<circle class="breathe" cx="401.6" cy="208.0" r="5" fill="#f87171"/>
+<text x="250" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">80%</text>
+<text x="367.5" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">85%</text>
+<text x="485" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">90%</text>
+<text x="602.5" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">95%</text>
+<text x="720" y="248" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">100%</text>
+<text x="485" y="272" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">Intervalos que contêm a verdade, em 200 temporadas</text>
+</g>
+<line x1="20" y1="382" x2="740" y2="382" stroke="#2a3036"/>
+<text x="20" y="402" font-size="13" fill="#b9c3ca">Gráfico de resultados reais. Menta: o jogo não tem efeitos de pares, como o modelo supõe. Vermelho: tem. A linha</text>
+<text x="20" y="420" font-size="13" fill="#b9c3ca">tracejada é a promessa.</text>
+</svg>

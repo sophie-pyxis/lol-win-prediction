@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0007-no-pair-effects.md)
+
 # 0007: No pair effects in the adopted model
 
 **Status:** accepted | **Architect:** Sophie Pyxis

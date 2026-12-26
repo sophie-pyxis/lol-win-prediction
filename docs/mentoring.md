@@ -1,3 +1,5 @@
+**English** | [Português](pt-BR/mentoring.md)
+
 # Mentoring guide
 
 Read the README first. Answer alone, then compare with the notes.

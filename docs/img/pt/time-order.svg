@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" width="760" role="img" aria-labelledby="time-order-t time-order-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="time-order-t">Um teste embaralhado esconde 0,0017 de log loss, porque o modelo já viu o futuro</title>
+<desc id="time-order-d">Antes: cada patch é parte treino e parte teste. Depois: 1 a 3 ensinam, 4 a 6 escolhem, 7 a 12 testam.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="428" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Um teste embaralhado esconde 0,0017 de log loss, porque o modelo já viu o</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">futuro</text>
+<g transform="translate(0 78)">
+<rect x="10" y="0" width="740" height="130" rx="16" fill="#f87171" fill-opacity="0.05" stroke="#f87171" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<rect x="10" y="150" width="740" height="130" rx="16" fill="#6ee7b7" fill-opacity="0.05" stroke="#6ee7b7" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<text x="26" y="24" font-size="13.5" font-weight="700" fill="#f87171" text-anchor="start">Antes: partidas embaralhadas, 25% guardadas para o teste</text>
+<text x="26" y="174" font-size="13.5" font-weight="700" fill="#6ee7b7" text-anchor="start">Depois: cada previsão vem antes dos resultados do seu patch</text>
+<rect class="wave" style="animation-delay:0.0s" x="30" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.0s" x="30" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.0s" x="30" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.0s" x="30" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.0s" x="30" y="194" width="50" height="58" rx="6" fill="#c084fc" fill-opacity=".8"/>
+<text x="55" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">1</text>
+<rect class="wave" style="animation-delay:0.3s" x="89" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.3s" x="89" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.3s" x="89" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.3s" x="89" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.3s" x="89" y="194" width="50" height="58" rx="6" fill="#c084fc" fill-opacity=".8"/>
+<text x="114" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">2</text>
+<rect class="wave" style="animation-delay:0.6s" x="148" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.6s" x="148" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.6s" x="148" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.6s" x="148" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.6s" x="148" y="194" width="50" height="58" rx="6" fill="#c084fc" fill-opacity=".8"/>
+<text x="173" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">3</text>
+<rect class="wave" style="animation-delay:0.9s" x="207" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.9s" x="207" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.9s" x="207" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.9s" x="207" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:0.9s" x="207" y="194" width="50" height="58" rx="6" fill="#bef264" fill-opacity=".8"/>
+<text x="232" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">4</text>
+<rect class="wave" style="animation-delay:1.2s" x="266" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.2s" x="266" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.2s" x="266" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.2s" x="266" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.2s" x="266" y="194" width="50" height="58" rx="6" fill="#bef264" fill-opacity=".8"/>
+<text x="291" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">5</text>
+<rect class="wave" style="animation-delay:1.5s" x="325" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.5s" x="325" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.5s" x="325" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.5s" x="325" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.5s" x="325" y="194" width="50" height="58" rx="6" fill="#bef264" fill-opacity=".8"/>
+<text x="350" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">6</text>
+<rect class="wave" style="animation-delay:1.8s" x="384" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.8s" x="384" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.8s" x="384" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.8s" x="384" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:1.8s" x="384" y="194" width="50" height="58" rx="6" fill="#facc15" fill-opacity=".8"/>
+<text x="409" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">7</text>
+<rect class="wave" style="animation-delay:2.1s" x="443" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.1s" x="443" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.1s" x="443" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.1s" x="443" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.1s" x="443" y="194" width="50" height="58" rx="6" fill="#facc15" fill-opacity=".8"/>
+<text x="468" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">8</text>
+<rect class="wave" style="animation-delay:2.4s" x="502" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.4s" x="502" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.4s" x="502" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.4s" x="502" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.4s" x="502" y="194" width="50" height="58" rx="6" fill="#facc15" fill-opacity=".8"/>
+<text x="527" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">9</text>
+<rect class="wave" style="animation-delay:2.7s" x="561" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.7s" x="561" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.7s" x="561" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.7s" x="561" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:2.7s" x="561" y="194" width="50" height="58" rx="6" fill="#facc15" fill-opacity=".8"/>
+<text x="586" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">10</text>
+<rect class="wave" style="animation-delay:3.0s" x="620" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.0s" x="620" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.0s" x="620" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.0s" x="620" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.0s" x="620" y="194" width="50" height="58" rx="6" fill="#facc15" fill-opacity=".8"/>
+<text x="645" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">11</text>
+<rect class="wave" style="animation-delay:3.3s" x="679" y="44" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.3s" x="679" y="59" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.3s" x="679" y="74" width="50" height="13" rx="3" fill="#c084fc" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.3s" x="679" y="89" width="50" height="13" rx="3" fill="#facc15" fill-opacity=".8"/>
+<rect class="wave" style="animation-delay:3.3s" x="679" y="194" width="50" height="58" rx="6" fill="#facc15" fill-opacity=".8"/>
+<text x="704" y="229" font-size="15" font-weight="700" fill="#0b0d0e" text-anchor="middle">12</text>
+<text x="30" y="271" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Depois da nota, os resultados do patch entram no passado e o próximo patch é previsto.</text>
+</g>
+<line x1="20" y1="392" x2="740" y2="392" stroke="#2a3036"/>
+<text x="20" y="412" font-size="13" fill="#b9c3ca">Antes e depois. Cada quadrado é um patch, em ordem de tempo. Violeta: aprender. Lima: escolher. Dourado: testar.</text>
+</svg>

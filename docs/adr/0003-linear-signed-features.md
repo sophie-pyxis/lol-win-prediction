@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0003-linear-signed-features.md)
+
 # 0003: Blue is +1 and red is -1
 
 **Status:** superseded by [0005](0005-dynamic-bradley-terry.md) | **Architect:** Sophie Pyxis

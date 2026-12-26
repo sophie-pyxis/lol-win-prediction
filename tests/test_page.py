@@ -30,7 +30,10 @@ import numpy as np
 import pytest
 
 # The builder under test; pyproject.toml puts the tools folder on the path.
-from build_docs import DOCS, SCORE_HEADER, build, score_rows, words
+from build_docs import DOCS, SCORE_HEADER, build, score_rows, texts
+
+# The switch between the languages, and the texts without a translation.
+from words import LANGUAGES, language, missing, say
 
 # Python makes the same forecast from the same weights.
 from lol_win.ratings import Z95, columns
@@ -41,63 +44,110 @@ from lol_win.study import PER_PATCH, SEED, TRUE_PAIRS
 # The simulated game itself.
 from lol_win.world import CHAMPIONS, World, sigmoid
 
+# English first, as on GitHub.
+NAMES = ("README.md", "README.pt-BR.md")
 # The red team that the simulator shows first.
 RED = np.array([[11, 20, 27, 4, 7]])
-# The first page of the project.
-README = (DOCS.parent / "README.md").read_text(encoding="utf-8")
+# The first page of the project in each language.
+README = {code: (DOCS.parent / name).read_text(encoding="utf-8") for code, name in zip(LANGUAGES, NAMES, strict=True)}
 # The numbers behind it.
 RESULTS: dict[str, Any] = json.loads((DOCS / "results.json").read_text(encoding="utf-8"))
 
 
 # Old figures beside new numbers would be worse than no figures.
-def test_the_documents_are_up_to_date() -> None:
-    """Every generated file equals the committed one."""
-    # Nothing is written here.
-    for name, text in build(write=False).items():
-        # The name shows which file has to be built again.
-        assert (DOCS / name).read_text(encoding="utf-8") == text, f"run `python tasks.py docs`: {name}"
+@pytest.mark.parametrize("code", LANGUAGES)
+def test_the_documents_are_up_to_date(code: str) -> None:
+    """Every generated file equals the committed one, and every text has a translation."""
+    # Everything inside the block uses this language.
+    with language(code):
+        # Nothing is written here.
+        for path, text in build(write=False).items():
+            # The path shows which file has to be built again.
+            assert path.read_text(encoding="utf-8") == text, f"run `python tasks.py docs`: {path}"
+    # A gap would show English words on the Portuguese page.
+    assert missing == []
+
+
+# A lost value in a translation would show a sentence without its number.
+def test_translations_keep_every_value() -> None:
+    """English and Portuguese sentences have the same names in braces."""
+    # All sentences of this repository.
+    pairs = json.loads((DOCS / "site" / "words.json").read_text(encoding="utf-8"))
+    # One pair at a time.
+    for english, portuguese in pairs.items():
+        # The order may change with the grammar, so sets are compared.
+        assert set(re.findall(r"{\w+}", english)) == set(re.findall(r"{\w+}", portuguese)), english
 
 
 # The page must open on a plane.
-def test_the_page_loads_nothing_from_outside() -> None:
+@pytest.mark.parametrize("name", ["index.html", "pt/index.html"])
+def test_the_page_loads_nothing_from_outside(name: str) -> None:
     """No script, style, font or picture comes from another place."""
     # The whole page as text.
-    page = (DOCS / "index.html").read_text(encoding="utf-8")
+    page = (DOCS / name).read_text(encoding="utf-8")
     # Anything that a browser would fetch by itself.
     assert not re.findall(r'\bsrc=|<link\b|@import|url\(\s*["\']?(?!#)', page)
 
 
 # A number in the README that nobody can repeat is a rumour.
-def test_the_readme_tables_equal_the_results() -> None:
-    """Both tables of the README are the ones that the program writes."""
-    # All models first, then the other findings.
-    for row in [SCORE_HEADER, *score_rows(RESULTS), *words(RESULTS)["facts"]]:
-        # A row of the README, as Markdown writes it.
-        assert f"| {' | '.join(row)} |" in README, row
+@pytest.mark.parametrize("code", LANGUAGES)
+def test_the_readme_tables_equal_the_results(code: str) -> None:
+    """Both tables of each README are the ones that Python writes."""
+    # Everything inside the block uses this language.
+    with language(code):
+        # All models first, then the other findings.
+        for row in [SCORE_HEADER, *score_rows(RESULTS), *texts(RESULTS)["facts"]]:
+            # A row of the README, as Markdown writes it.
+            assert f"| {' | '.join(say(cell) for cell in row)} |" in README[code], row
 
 
 # Sentences quote numbers too, and they go stale more easily than tables.
 def test_the_sentences_of_the_readme_quote_the_results() -> None:
-    """The three numbers of the opening text are the measured ones."""
+    """The three numbers of the opening text are the measured ones, in both languages."""
     # The same texts as on the page.
-    lead, card = words(RESULTS)["lead"], words(RESULTS)["numbers"][2][0]
+    lead, card = texts(RESULTS)["lead"], texts(RESULTS)["numbers"][2][0]
     # The ceiling and the accuracy, in the order of the sentence.
     best, reached = re.findall(r"\d+%", lead)
     # One sentence of the README holds both.
-    assert f"right in {best} of the matches, and this model reaches {reached}" in README
+    assert f"right in {best} of the matches, and this model reaches {reached}" in README["en-GB"]
     # The trap has its own sentence.
-    assert f"rare champion in {card} of the simulated seasons" in README
+    assert f"rare champion in {card} of the simulated seasons" in README["en-GB"]
+    # The same claim in Portuguese.
+    assert f"acertaria {best} das partidas, e este modelo chega a {reached}" in README["pt-BR"]
+    # And the same trap.
+    assert f"campeão raro em {card} das temporadas simuladas" in README["pt-BR"]
 
 
 # The credit and the notice belong to every public text.
 def test_both_authors_and_the_notice_are_visible() -> None:
-    """README and page name both authors and deny any link with Riot Games."""
-    # The two public faces of the project.
-    for text in (README, (DOCS / "index.html").read_text(encoding="utf-8")):
-        # The order of the names is the one of the licence.
-        assert "Mário Vasconcelos and Sophie Pyxis" in text
-        # The words that the rights holder asks for.
-        assert "Not affiliated with Riot Games" in text
+    """Every README and page names both authors and denies any link with Riot Games."""
+    # The two English texts.
+    for text in (README["en-GB"], (DOCS / "index.html").read_text(encoding="utf-8")):
+        # The order of the names is the one of the licence, and the notice uses fixed words.
+        assert "Mário Vasconcelos and Sophie Pyxis" in text and "Not affiliated with Riot Games" in text
+    # The two Portuguese texts.
+    for text in (README["pt-BR"], (DOCS / "pt" / "index.html").read_text(encoding="utf-8")):
+        # The same two facts.
+        assert "Mário Vasconcelos e Sophie Pyxis" in text and "Sem vínculo com a Riot Games" in text
+
+
+# A document that exists in one language only would break the switch at its top.
+def test_every_document_exists_in_both_languages() -> None:
+    """docs/ and docs/pt-BR/ hold the same documents, each with a switch and with working links."""
+    # Documents by their path under docs/, without the Portuguese folder.
+    english = {path.relative_to(DOCS) for path in DOCS.rglob("*.md") if "pt-BR" not in path.parts}
+    # The same for the Portuguese folder.
+    assert english == {path.relative_to(DOCS / "pt-BR") for path in (DOCS / "pt-BR").rglob("*.md")}
+    # Every document of the repository.
+    for path in [*DOCS.rglob("*.md"), *(DOCS.parent / name for name in NAMES)]:
+        # The whole text, because links can be anywhere.
+        text = path.read_text(encoding="utf-8")
+        # The first line leads to the other language.
+        assert "[Português]" in text.splitlines()[0] or "[English]" in text.splitlines()[0], path
+        # Links to files, without the ones to the web and to a place on the same page.
+        for link in re.findall(r"\]\((?!http|#)([^)#]+)", text):
+            # A broken link would send the reader to an error page.
+            assert (path.parent / link).exists(), f"{path}: {link}"
 
 
 # Node takes the file of the page, runs it on many drafts and prints the answers.

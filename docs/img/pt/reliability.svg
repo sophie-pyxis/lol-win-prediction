@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 552" width="760" role="img" aria-labelledby="reliability-t reliability-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="reliability-t">O modelo exagera um pouco aqui: inclinação de calibração 0,84 (0,73 a 0,96)</title>
+<desc id="reliability-d">prometido 36%, observado 39% (35% a 42%); prometido 42%, observado 45% (41% a 48%); prometido 45%, observado 47% (43% a 50%); prometido 48%, observado 46% (43% a 50%); prometido 50%, observado 48% (45% a 51%); prometido 52%, observado 49% (46% a 52%); prometido 55%, observado 53% (50% a 56%); prometido 58%, observado 58% (55% a 61%); prometido 61%, observado 59% (56% a 63%); prometido 67%, observado 65% (62% a 68%)</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="552" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O modelo exagera um pouco aqui: inclinação de calibração 0,84 (0,73 a 0,96)</text>
+<g transform="translate(0 54)">
+<line x1="150" y1="370" x2="610" y2="370" stroke="#2a3036"/>
+<line x1="150" y1="296.667" x2="610" y2="296.667" stroke="#2a3036"/>
+<line x1="150" y1="223.333" x2="610" y2="223.333" stroke="#2a3036"/>
+<line x1="150" y1="150" x2="610" y2="150" stroke="#2a3036"/>
+<line x1="150" y1="76.6667" x2="610" y2="76.6667" stroke="#2a3036"/>
+<path d="M150.0 370.0L610.0 40.0" stroke="#a1a1aa" stroke-width="1.6" stroke-dasharray="6 5" stroke-opacity=".8"/>
+<text x="142" y="374.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">30%</text>
+<text x="142" y="301.167" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">40%</text>
+<text x="142" y="227.833" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">50%</text>
+<text x="142" y="154.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">60%</text>
+<text x="142" y="81.1667" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">70%</text>
+<text x="150" y="390" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">30%</text>
+<text x="252.222" y="390" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">40%</text>
+<text x="354.444" y="390" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">50%</text>
+<text x="456.667" y="390" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">60%</text>
+<text x="558.889" y="390" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">70%</text>
+<text x="380" y="412" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">Chance prometida pelo modelo</text>
+<text x="110" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Partidas vencidas pelo azul</text>
+<path d="M208.9 329.8V283.1" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="208.9" cy="306.4" r="6" fill="#6ee7b7"/>
+<path d="M267.9 287.1V239.4" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="267.9" cy="263.3" r="6" fill="#6ee7b7"/>
+<path d="M302.3 271.7V223.9" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="302.3" cy="247.8" r="6" fill="#6ee7b7"/>
+<path d="M330.1 273.3V225.5" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="330.1" cy="249.4" r="6" fill="#6ee7b7"/>
+<path d="M354.4 262.0V214.0" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="354.4" cy="238.0" r="6" fill="#6ee7b7"/>
+<path d="M378.5 255.4V207.5" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="378.5" cy="231.5" r="6" fill="#6ee7b7"/>
+<path d="M404.7 226.9V179.0" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="404.7" cy="203.0" r="6" fill="#6ee7b7"/>
+<path d="M432.5 188.3V141.0" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="432.5" cy="164.7" r="6" fill="#6ee7b7"/>
+<path d="M465.7 177.6V130.5" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="465.7" cy="154.1" r="6" fill="#6ee7b7"/>
+<path d="M524.3 137.0V91.3" stroke="#6ee7b7" stroke-width="2.2"/>
+<circle class="breathe" cx="524.3" cy="114.1" r="6" fill="#6ee7b7"/>
+</g>
+<line x1="20" y1="498" x2="740" y2="498" stroke="#2a3036"/>
+<text x="20" y="518" font-size="13" fill="#b9c3ca">Gráfico de resultados reais. Cada ponto é um décimo das partidas de teste. Na linha tracejada, promessa e</text>
+<text x="20" y="536" font-size="13" fill="#b9c3ca">resultado coincidem.</text>
+</svg>

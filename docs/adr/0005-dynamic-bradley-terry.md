@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0005-dynamic-bradley-terry.md)
+
 # 0005: A belief for each champion, updated patch by patch
 
 **Status:** accepted, supersedes [0003](0003-linear-signed-features.md) | **Architect:** Sophie Pyxis

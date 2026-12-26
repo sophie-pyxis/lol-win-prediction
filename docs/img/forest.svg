@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 932" width="760" role="img" aria-labelledby="forest-t forest-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="forest-t">After a whole season only 10 of 30 champions are clearly better or worse than the average</title>
-<desc id="forest-d">30 champions, from Granite to Jasper, with estimate, interval and truth.</desc>
+<desc id="forest-d">Champions sorted by win rate, each one with its estimate, its interval and the truth.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}

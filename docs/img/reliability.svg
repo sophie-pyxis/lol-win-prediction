@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 558" width="760" role="img" aria-labelledby="reliability-t reliability-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="reliability-t">The model exaggerates a little here: calibration slope 0.84, interval 0.73 to 0.96</title>
-<desc id="reliability-d">Promised and observed: 36% and 39% (35% to 42%); 42% and 45% (41% to 48%); 45% and 47% (43% to 50%); 48% and 46% (43% to 50%); 50% and 48% (45% to 51%); 52% and 49% (46% to 52%); 55% and 53% (50% to 56%); 58% and 58% (55% to 61%); 61% and 59% (56% to 63%); 67% and 65% (62% to 68%)</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 534" width="760" role="img" aria-labelledby="reliability-t reliability-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="reliability-t">The model exaggerates a little here: calibration slope 0.84 (0.73 to 0.96)</title>
+<desc id="reliability-d">promised 36%, observed 39% (35% to 42%); promised 42%, observed 45% (41% to 48%); promised 45%, observed 47% (43% to 50%); promised 48%, observed 46% (43% to 50%); promised 50%, observed 48% (45% to 51%); promised 52%, observed 49% (46% to 52%); promised 55%, observed 53% (50% to 56%); promised 58%, observed 58% (55% to 61%); promised 61%, observed 59% (56% to 63%); promised 67%, observed 65% (62% to 68%)</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -9,10 +9,9 @@
 .still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
-<rect width="760" height="558" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The model exaggerates a little here: calibration slope 0.84, interval 0.73 to</text>
-<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">0.96</text>
-<g transform="translate(0 78)">
+<rect width="760" height="534" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The model exaggerates a little here: calibration slope 0.84 (0.73 to 0.96)</text>
+<g transform="translate(0 54)">
 <line x1="150" y1="370" x2="610" y2="370" stroke="#2a3036"/>
 <line x1="150" y1="296.667" x2="610" y2="296.667" stroke="#2a3036"/>
 <line x1="150" y1="223.333" x2="610" y2="223.333" stroke="#2a3036"/>
@@ -52,6 +51,6 @@
 <path d="M524.3 137.0V91.3" stroke="#6ee7b7" stroke-width="2.2"/>
 <circle class="breathe" cx="524.3" cy="114.1" r="6" fill="#6ee7b7"/>
 </g>
-<line x1="20" y1="522" x2="740" y2="522" stroke="#2a3036"/>
-<text x="20" y="542" font-size="13" fill="#b9c3ca">Chart of real results. Each point is a tenth of the test matches. On the dashed line, promise and result agree.</text>
+<line x1="20" y1="498" x2="740" y2="498" stroke="#2a3036"/>
+<text x="20" y="518" font-size="13" fill="#b9c3ca">Chart of real results. Each point is a tenth of the test matches. On the dashed line, promise and result agree.</text>
 </svg>

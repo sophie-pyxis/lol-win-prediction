@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0006-time-order-and-proper-scores.md)
+
 # 0006: Test in time order and judge by log loss
 
 **Status:** accepted | **Architect:** Sophie Pyxis

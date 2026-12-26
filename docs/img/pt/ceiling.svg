@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 526" width="760" role="img" aria-labelledby="ceiling-t ceiling-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="ceiling-t">A primeira versão marcou 70% porque campeões tão desiguais quanto os dela permitem 73%</title>
+<desc id="ceiling-d">dispersão 0,03 dá 52,9%; dispersão 0,06 dá 54,4%; dispersão 0,09 dá 56,1%; dispersão 0,12 dá 57,9%; dispersão 0,2 dá 62,4%; dispersão 0,3 dá 67,3%; dispersão 0,45 dá 73,2%</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="526" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">A primeira versão marcou 70% porque campeões tão desiguais quanto os dela</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">permitem 73%</text>
+<g transform="translate(0 78)">
+<line x1="80" y1="310" x2="720" y2="310" stroke="#2a3036"/>
+<line x1="80" y1="258" x2="720" y2="258" stroke="#2a3036"/>
+<line x1="80" y1="206" x2="720" y2="206" stroke="#2a3036"/>
+<line x1="80" y1="154" x2="720" y2="154" stroke="#2a3036"/>
+<line x1="80" y1="102" x2="720" y2="102" stroke="#2a3036"/>
+<line x1="80" y1="50" x2="720" y2="50" stroke="#2a3036"/>
+<text x="72" y="314.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">50%</text>
+<text x="72" y="262.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">55%</text>
+<text x="72" y="210.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">60%</text>
+<text x="72" y="158.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">65%</text>
+<text x="72" y="106.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">70%</text>
+<text x="72" y="54.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">75%</text>
+<text x="118.4" y="330" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0,03</text>
+<text x="233.6" y="330" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0,12</text>
+<text x="336" y="330" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0,2</text>
+<text x="464" y="330" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0,3</text>
+<text x="656" y="330" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0,45</text>
+<text x="400" y="352" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">Dispersão da força dos campeões (escala logit)</text>
+<text x="40" y="38" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Melhor acurácia possível</text>
+<path d="M118.4 279.9L156.8 264.4L195.2 246.3L233.6 228.0L336.0 181.1L464.0 129.8L656.0 68.8" fill="none" stroke="#facc15" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#facc15" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M118.4 279.9L156.8 264.4L195.2 246.3L233.6 228.0L336.0 181.1L464.0 129.8L656.0 68.8"/></circle>
+<circle class="breathe" cx="233.6" cy="228.0" r="8" fill="#6ee7b7"/>
+<text x="247.6" y="251.975" font-size="14" font-weight="700" fill="#6ee7b7" text-anchor="start">esta versão: 57,9%</text>
+<circle class="breathe" cx="656.0" cy="68.8" r="8" fill="#f87171"/>
+<text x="642" y="60.7616" font-size="14" font-weight="700" fill="#f87171" text-anchor="end">primeira versão: 73,2%</text>
+<text x="720" y="296" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">Com 0,12, um campeão um degrau acima da média vence 53% das partidas.</text>
+</g>
+<line x1="20" y1="472" x2="740" y2="472" stroke="#2a3036"/>
+<text x="20" y="492" font-size="13" fill="#b9c3ca">Gráfico de resultados reais. A linha é a acurácia de quem conhece todas as chances verdadeiras. Nenhum modelo a</text>
+<text x="20" y="510" font-size="13" fill="#b9c3ca">supera, em média.</text>
+</svg>

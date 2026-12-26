@@ -1,3 +1,5 @@
+**English** | [Português](pt-BR/architecture.md)
+
 # Architecture
 
 One Python process, one numeric library, no network. The study reads nothing from outside and writes two files.

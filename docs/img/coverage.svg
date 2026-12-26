@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" role="img" aria-labelledby="coverage-t coverage-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="coverage-t">For popular champions a “95%” interval holds the truth only 86% of the time</title>
-<desc id="coverage-d">rare: 93.8% (92.7% to 94.8%) with pair effects, 96.8% (96.0% to 97.6%) without; middle: 91.1% (89.9% to 92.4%) with pair effects, 97.0% (96.1% to 97.8%) without; popular: 86.5% (84.9% to 88.0%) with pair effects, 96.8% (96.0% to 97.6%) without</desc>
+<desc id="coverage-d">Rare champions: 93.8% (92.7% to 94.8%) with pair effects, 96.8% (96.0% to 97.6%) without; Middle champions: 91.1% (89.9% to 92.4%) with pair effects, 97.0% (96.1% to 97.8%) without; Popular champions: 86.5% (84.9% to 88.0%) with pair effects, 96.8% (96.0% to 97.6%) without</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
