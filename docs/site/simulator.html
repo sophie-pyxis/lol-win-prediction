@@ -1,0 +1,35 @@
+<p>Build two teams. The model answers with a chance, an interval and the work of each pick. The game is simulated, so the page also knows the true chance. Try the trap: fill blue with the five best win rates of the first patch, then compare the promise with the truth.</p>
+<div class="panel" id="draft">
+<div>
+<label for="moment">What the model has seen<select id="moment"></select></label>
+<label for="rule">Fill the blue team with the best five by<select id="rule"><option value="win_rate">raw win rate</option><option value="strength">estimated strength</option><option value="low">lower end of the interval</option></select></label>
+<p><button type="button" id="fill">Fill blue</button> <button type="button" id="swap">Swap the sides</button></p>
+<fieldset><legend>Blue team</legend><div id="blue"></div></fieldset>
+<fieldset><legend>Red team</legend><div id="red"></div></fieldset>
+</div>
+<div>
+<p role="status" aria-live="polite" id="answer"></p>
+<div id="gauge" aria-hidden="true"><i id="range"></i><i id="guess"></i><i id="real"></i></div>
+<p><small>Band: 95% interval for the chance. Mint line: the estimate. Gold line: the truth. The middle is 50%.</small></p>
+<div class="scroll" tabindex="0" role="group" aria-label="Work of each pick"><table><caption>What each pick adds for its own team, in points of chance from 50%, with its interval</caption><thead><tr><th scope="col">Pick</th><th scope="col">Games seen</th><th scope="col">Win rate</th><th scope="col">Adds</th></tr></thead><tbody id="work"></tbody></table></div>
+</div>
+</div>
+<style>
+/* Two fields side by side, or one under the other on a phone. */
+#blue, #red { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem; }
+/* Selects fill their cell, so the names line up. */
+#draft select { width: 100%; }
+/* A quiet border groups the five picks of a team. */
+fieldset { border: 1px solid var(--line); border-radius: .8rem; margin: 0 0 1rem; min-width: 0; }
+/* The scale from 0% to 100%, with a mark in the middle. */
+#gauge { position: relative; height: 2.6rem; border-radius: .6rem; border: 1px solid #5a6b78; background: linear-gradient(90deg, #0b0d0e 49.7%, #b9c3ca 49.7% 50.3%, #0b0d0e 50.3%); }
+/* Three marks share the scale and are placed by the script. */
+#gauge i { position: absolute; top: 0; bottom: 0; }
+/* The interval is a band, because every value in it is possible. */
+#range { background: #38bdf8; opacity: .45; }
+/* The estimate is a thin line. */
+#guess { width: 4px; background: var(--mint); }
+/* The truth is a line of another colour. */
+#real { width: 4px; background: #facc15; }
+</style>
+<script type="application/json" id="weights">{{WEIGHTS}}</script>
