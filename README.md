@@ -6,6 +6,8 @@
 
 > **Community project.** Built by Mário Vasconcelos and Sophie Pyxis for the Dados de Fato community challenge on digital games, and rebuilt in 2026 with synthetic data. I have 12+ years in data, including research, and have led and hired data teams.
 
+> **Why this repository was rebuilt.** It replaces an earlier version made with Mário Vasconcelos. In 2026 I rebuilt the architecture, code, tests and documentation with the standards I learned in practice and now teach as a mentor. The result is a case to study, present and discuss.
+
 **Not affiliated with Riot Games**, which does not endorse or sponsor this project. No real match, name, logo or picture of the game is used.
 
 **[Open the interactive page](https://sophie-pyxis.github.io/lol-win-prediction/)**: draft two teams, and see the chance, its interval and the truth. It has a switch to Portuguese.

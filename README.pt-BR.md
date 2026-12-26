@@ -6,6 +6,8 @@
 
 > **Projeto da comunidade.** Feito por Mário Vasconcelos e Sophie Pyxis para o desafio da comunidade Dados de Fato sobre jogos digitais, e refeito em 2026 com dados sintéticos. Tenho mais de 12 anos na área de dados, incluindo pesquisa, e já contratei e liderei times de dados.
 
+> **Por que este repositório foi refeito.** Ele substitui uma versão anterior feita com Mário Vasconcelos. Em 2026, refiz a arquitetura, o código, os testes e a documentação com os padrões que aprendi na prática e que hoje ensino em mentorias. O resultado é um case para estudar, apresentar e discutir.
+
 **Sem vínculo com a Riot Games**, que não endossa nem patrocina este projeto. Nenhuma partida, nome, logotipo ou imagem do jogo real é usada.
 
 **[Abra a página interativa](https://sophie-pyxis.github.io/lol-win-prediction/pt/)**: monte dois times e veja a chance, o intervalo e a verdade. A página tem um botão para o inglês.
