@@ -4,6 +4,13 @@
 
 # How much of a match is decided by the draft?
 
+<!-- portfolio:top -->
+[![Interactive page](https://img.shields.io/badge/Interactive%20page-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/lol-win-prediction/)
+[![Em português](https://img.shields.io/badge/Em%20portugu%C3%AAs-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/lol-win-prediction/pt/)
+[![Tests](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/lol-win-prediction/ci.yml?branch=main&style=for-the-badge&label=tests&labelColor=14181b)](https://github.com/sophie-pyxis/lol-win-prediction/actions/workflows/ci.yml)
+[![MIT licence](https://img.shields.io/badge/MIT%20licence-14181b?style=for-the-badge)](LICENSE)
+<!-- /portfolio:top -->
+
 > **Community project.** Built by Mário Vasconcelos and Sophie Pyxis for the Dados de Fato community challenge on digital games, and rebuilt in 2026 with synthetic data. I have 12+ years in data, including research, and have led and hired data teams.
 
 > **Why this repository was rebuilt.** It replaces an earlier version made with Mário Vasconcelos. In 2026 I rebuilt the architecture, code, tests and documentation with the standards I learned in practice and now teach as a mentor. The result is a case to study, present and discuss.
@@ -121,6 +128,18 @@ Start with `src/lol_win/matches.py`, then `ratings.py`, `scoring.py`, `world.py`
 | [Decisions](docs/adr) | Context, options refused, and the sign that it is time to change |
 | [Mentoring guide](docs/mentoring.md) | Questions for seniors, principal engineers and architects |
 | [Sources](docs/references.md) | Papers, a dissertation, standards and official documentation |
+
+<!-- portfolio:bottom -->
+## More from this portfolio
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/case-promotion-experiment"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-promotion-experiment/main/docs/img/hero.svg" width="100%" alt="Two market stalls at dusk; the busy one loses coins through a hole while a curtain hides the scales"></a><br><b><a href="https://github.com/sophie-pyxis/case-promotion-experiment">Which discount pays?</a></b></td>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/case-review-rating-nlp"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-review-rating-nlp/main/docs/img/hero.svg" width="100%" alt="Paper lanterns rise from a night market into five constellations, from one star to five"></a><br><b><a href="https://github.com/sophie-pyxis/case-review-rating-nlp">Star rating from review text</a></b></td>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/case-ml-scoring-api"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-ml-scoring-api/main/docs/img/hero.svg" width="100%" alt="Three identical letters fly into a glowing dial and a single seal comes out"></a><br><b><a href="https://github.com/sophie-pyxis/case-ml-scoring-api">Credit scoring API</a></b></td>
+</tr></table>
+
+[All projects](https://github.com/sophie-pyxis#featured-projects) · [Website](https://sophie-pyxis.github.io/) · [LinkedIn](https://www.linkedin.com/in/sophie-pyxis/) · [Articles](https://dev.to/sophie-pyxis)
+<!-- /portfolio:bottom -->
 
 ## Licence and credits
 
