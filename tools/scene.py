@@ -151,7 +151,7 @@ def scene(width: float, height: float, size: float) -> str:
         # The ground is lit from the left in blue and from the right in orange.
         f'</filter><linearGradient id="hero-sky"><stop offset="0" stop-color="{TEAMS[0]}" stop-opacity=".22"/>',
         # The middle stays dark, so that the river shines.
-        '<stop offset=".5" stop-color="#0b0d0e" stop-opacity="0"/>',
+        '<stop offset=".5" stop-color="#0b0a09" stop-opacity="0"/>',
         # The warm side.
         f'<stop offset="1" stop-color="{TEAMS[1]}" stop-opacity=".20"/></linearGradient>',
         # The water changes from violet to mint on its way down.

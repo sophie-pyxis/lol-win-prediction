@@ -85,8 +85,8 @@ def test_the_page_loads_nothing_from_outside(name: str) -> None:
     """No script, style, font or picture comes from another place."""
     # The whole page as text.
     page = (DOCS / name).read_text(encoding="utf-8")
-    # Anything that a browser would fetch by itself.
-    assert not re.findall(r'\bsrc=|<link\b|@import|url\(\s*["\']?(?!#)', page)
+    # Anything that a browser would fetch by itself; a data address is already inside the page, as the fonts are.
+    assert not re.findall(r'\bsrc=|<link\b|@import|url\(\s*["\']?(?!#|data:)', page)
 
 
 # A number in the README that nobody can repeat is a rumour.

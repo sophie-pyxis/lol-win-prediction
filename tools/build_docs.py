@@ -212,7 +212,7 @@ def before_after(results: dict[str, Any]) -> Figure:
             f'<rect {style} x="{left}" y="194" width="50" height="58" rx="6" fill="{KINDS[kind]}" fill-opacity=".8"/>'
         )
         # The number of the patch, dark on the bright square.
-        figure.text(left + 25, 229, str(index + 1), 15, "#0b0d0e", True, "middle", False)
+        figure.text(left + 25, 229, str(index + 1), 15, "#0b0a09", True, "middle", False)
     # What happens after each patch in the new version.
     words = "After each patch is scored, its results join the past and the next patch is forecast."
     # Under the squares of the new version.
@@ -624,7 +624,7 @@ def forest(results: dict[str, Any]) -> Figure:
             # The place of the truth on the scale of the row.
             f'transform="translate({place(row["truth"]):.1f} {level}) rotate(45)" '
             # A dark border separates it from the point.
-            f'fill="{KINDS["gold"]}" stroke="#0b0d0e"/>'
+            f'fill="{KINDS["gold"]}" stroke="#0b0a09"/>'
         )
     # Marks of the scale.
     for mark in (-0.4, -0.2, 0.0, 0.2, 0.4):

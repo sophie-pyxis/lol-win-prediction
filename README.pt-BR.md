@@ -5,10 +5,12 @@
 # Quanto de uma partida o draft decide?
 
 <!-- portfolio:top -->
-[![Página interativa](https://img.shields.io/badge/P%C3%A1gina%20interativa-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/lol-win-prediction/pt/)
-[![In English](https://img.shields.io/badge/In%20English-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/lol-win-prediction/)
-[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/lol-win-prediction/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=14181b)](https://github.com/sophie-pyxis/lol-win-prediction/actions/workflows/ci.yml)
-[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a%20MIT-14181b?style=for-the-badge)](LICENSE)
+[![Página interativa](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/pagina-interativa.svg)](https://sophie-pyxis.github.io/lol-win-prediction/pt/)
+[![In English](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/in-english.svg)](https://sophie-pyxis.github.io/lol-win-prediction/)
+[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/lol-win-prediction/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=0b0a09)](https://github.com/sophie-pyxis/lol-win-prediction/actions/workflows/ci.yml)
+[![Licença MIT](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/licenca-mit.svg)](LICENSE)
+
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 <!-- /portfolio:top -->
 
 > **Projeto da comunidade.** Feito por Mário Vasconcelos e Sophie Pyxis para o desafio da comunidade Dados de Fato sobre jogos digitais, e refeito em 2026 com dados sintéticos. Tenho mais de 12 anos na área de dados, incluindo pesquisa, e já contratei e liderei times de dados.
@@ -130,6 +132,8 @@ Comece por `src/lol_win/matches.py`, depois `ratings.py`, `scoring.py`, `world.p
 | [Fontes](docs/pt-BR/references.md) | Artigos, uma dissertação, normas e documentação oficial |
 
 <!-- portfolio:bottom -->
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
+
 ## Mais deste portfólio
 
 <table><tr>
