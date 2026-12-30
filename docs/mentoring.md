@@ -36,3 +36,19 @@ Read the README first. Answer alone, then compare with the notes.
    A good answer uses the ceiling: most of the result is not in the draft. More modelling cannot change that, only other data can.
 4. **What must be true before real data comes in?**
    A good answer covers rights and policy, personal data of players, reconciliation with the source, and an evaluation that respects time and players.
+
+## The same idea in other repositories
+
+Read the two decisions side by side. The idea is the same, and the reasons are not.
+
+| Idea | Here | There |
+|---|---|---|
+| Refused rows are counted, not lost | [0004](adr/0004-typed-keys-and-counted-refusals.md) | [Beverage lakehouse: three destinations and independent counts](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/adr/0007-three-destinations.md) |
+| A better score is not enough to adopt a model | [0007](adr/0007-no-pair-effects.md) | [Star rating: the language model stays optional](https://github.com/sophie-pyxis/case-review-rating-nlp/blob/main/docs/adr/0007-optional-language-model.md) |
+| Say what invented data can prove | [0008](adr/0008-simulated-matches-only.md) | [Star rating: real reviews are the judge](https://github.com/sophie-pyxis/case-review-rating-nlp/blob/main/docs/adr/0006-real-reviews-as-judge.md) |
+
+**Compare.** This study refuses the pair model and the star rating keeps the language model as an option. Which costs explain the two different answers?
+
+Which level would each decision have in your company, and who would approve it? The [decision guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/decision-guide.md) of ADR Hub helps you to answer.
+
+The free course [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/#casos) lists the lessons that use this repository.

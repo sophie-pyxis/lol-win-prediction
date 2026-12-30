@@ -126,7 +126,7 @@ Start with `src/lol_win/matches.py`, then `ratings.py`, `scoring.py`, `world.py`
 |---|---|
 | [Architecture](docs/architecture.md) | Views by reader, and quality attributes with their evidence |
 | [Decisions](docs/adr) | Context, options refused, and the sign that it is time to change |
-| [Mentoring guide](docs/mentoring.md) | Questions for seniors, principal engineers and architects |
+| [Mentoring guide](docs/mentoring.md) | Questions for seniors, principal engineers and architects, and the same ideas in other repositories |
 | [Sources](docs/references.md) | Papers, a dissertation, standards and official documentation |
 
 <!-- portfolio:bottom -->

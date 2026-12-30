@@ -36,3 +36,19 @@ Leia primeiro o README. Responda sem ajuda e depois compare com as notas.
    Uma boa resposta usa o teto: a maior parte do resultado não está no draft. Mais modelagem não muda isso, só outros dados mudam.
 4. **O que precisa ser verdade antes de entrarem dados reais?**
    Uma boa resposta cobre direitos e política, dados pessoais dos jogadores, conciliação com a origem e uma avaliação que respeite tempo e jogadores.
+
+## A mesma ideia em outros repositórios
+
+Leia as duas decisões lado a lado. A ideia é a mesma, e os motivos não.
+
+| Ideia | Aqui | Lá |
+|---|---|---|
+| Linhas recusadas são contadas, não perdidas | [0004](adr/0004-typed-keys-and-counted-refusals.md) | [Lakehouse de bebidas: três destinos e contagens independentes](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/pt-BR/adr/0007-three-destinations.md) |
+| Um resultado melhor não basta para adotar um modelo | [0007](adr/0007-no-pair-effects.md) | [Estrelas da avaliação: o modelo de linguagem fica opcional](https://github.com/sophie-pyxis/case-review-rating-nlp/blob/main/docs/pt-BR/adr/0007-optional-language-model.md) |
+| Dizer o que dados inventados conseguem provar | [0008](adr/0008-simulated-matches-only.md) | [Estrelas da avaliação: avaliações reais são o juiz](https://github.com/sophie-pyxis/case-review-rating-nlp/blob/main/docs/pt-BR/adr/0006-real-reviews-as-judge.md) |
+
+**Compare.** Este estudo recusa o modelo de pares, e o das estrelas mantém o modelo de linguagem como opção. Que custos explicam as duas respostas?
+
+Que nível cada decisão teria na sua empresa, e quem aprovaria? O [guia de decisão](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) do ADR Hub ajuda a responder.
+
+O curso gratuito [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/#casos) mostra as aulas que usam este repositório.
